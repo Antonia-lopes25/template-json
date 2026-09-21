@@ -26,7 +26,8 @@
             "icon_color": "{{ settings.color_palette.accent }}",
             "text": "Free shipping over $35",
             "text_color": "{{ settings.color_palette.foreground }}"
-          }
+          },
+          "blocks": {}
         },
         "guarantee": {
           "type": "_psai-ticker-usp",
@@ -36,13 +37,16 @@
             "icon_color": "{{ settings.color_palette.accent }}",
             "text": "60-Night Glow Guarantee",
             "text_color": "{{ settings.color_palette.foreground }}"
-          }
+          },
+          "blocks": {}
         },
         "social": {
           "type": "_psai-ticker-text",
+          "disabled": true,
           "settings": {
             "title": "30,000+ bottles glowing"
-          }
+          },
+          "blocks": {}
         },
         "fragrance": {
           "type": "_psai-ticker-usp",
@@ -52,7 +56,8 @@
             "icon_color": "{{ settings.color_palette.accent }}",
             "text": "Fragrance-free",
             "text_color": "{{ settings.color_palette.foreground }}"
-          }
+          },
+          "blocks": {}
         },
         "derm": {
           "type": "_psai-ticker-usp",
@@ -62,7 +67,8 @@
             "icon_color": "{{ settings.color_palette.accent }}",
             "text": "Dermatologist-tested",
             "text_color": "{{ settings.color_palette.foreground }}"
-          }
+          },
+          "blocks": {}
         },
         "vegan": {
           "type": "_psai-ticker-usp",
@@ -72,7 +78,8 @@
             "icon_color": "{{ settings.color_palette.accent }}",
             "text": "Vegan & cruelty-free",
             "text_color": "{{ settings.color_palette.foreground }}"
-          }
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -85,23 +92,40 @@
       ],
       "settings": {
         "visibility": "always-display",
-        "speed": 2.5,
+        "speed": 2,
         "direction": "normal",
         "stop_on_hover": true,
         "mobile_spacing": 48,
         "desktop_spacing": 80,
-        "mobile_text_size": 22,
-        "desktop_text_size": 26,
+        "mobile_text_size": 16,
+        "desktop_text_size": 20,
         "italic_text": false,
         "uppercase_text": true,
         "bold_text": false,
+        "mobile_image_height": 26,
+        "desktop_image_height": 40,
         "section_width": "full-width",
+        "color_scheme": "accent-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
         "background_color": "{{ settings.color_palette.background_alt }}",
         "hidden_products": "",
         "enable_specific_display": false,
         "displayed_products": "",
-        "padding-block-start": 32,
-        "padding-block-end": 32
+        "padding-block-start": 16,
+        "padding-block-end": 16,
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 12
+      }
+    },
+    "scroll_progress": {
+      "type": "psai-page-scroll-progress",
+      "settings": {
+        "bar_height": 5,
+        "filled_color": "{{ settings.color_palette.accent }}",
+        "corner_radius": 3,
+        "position": "top"
       }
     },
     "main": {
@@ -120,6 +144,7 @@
             "slideshow_mobile_controls_style": "dots",
             "thumbnail_position": "bottom",
             "thumbnail_width": 64,
+            "thumbnail_radius": 0,
             "aspect_ratio": "1",
             "constrain_to_viewport": true,
             "media_fit": "cover",
@@ -148,11 +173,13 @@
             "gap": 20,
             "sticky_details_desktop": true,
             "background_media": "none",
+            "background_color": "",
             "video_position": "cover",
             "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 24,
             "padding-block-end": 24,
@@ -164,12 +191,12 @@
               "type": "psai-rating-stars",
               "settings": {
                 "rating": 4.8,
-                "star_size": 18,
+                "star_size": 10,
                 "star_color": "{{ settings.color_palette.accent }}",
                 "bg_stars_style": "full",
                 "bg_star_color": "{{ settings.color_palette.icon_background }}",
                 "label": "<strong>4.8</strong> · 2,476 reviews · 30,000+ bottles sold",
-                "size": 15,
+                "size": 10,
                 "alignment": "flex-start",
                 "scroll_id": "#shopify-section-reviews",
                 "margin_top": 0,
@@ -196,6 +223,7 @@
                 "height": "fit",
                 "custom_height": 100,
                 "background_media": "none",
+                "background_color": "",
                 "video_position": "cover",
                 "background_image_position": "cover",
                 "toggle_overlay": false,
@@ -205,6 +233,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
+                "border_color": "",
                 "border_radius": 0,
                 "link": "",
                 "open_in_new_tab": false,
@@ -223,13 +252,14 @@
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
-                    "type_preset": "h2",
+                    "type_preset": "h1",
                     "font": "var(--font-heading--family)",
                     "font_size": "",
                     "line_height": "tight",
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "balance",
+                    "text_color": "",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -254,6 +284,7 @@
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
+                    "text_color": "",
                     "padding-block-start": 4,
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
@@ -270,38 +301,33 @@
             "review_avatars": {
               "type": "psai-review-avatars",
               "settings": {
-                "alignment": "start",
+                "alignment": "center",
                 "corner_radius": 30,
                 "avatars_position": "left",
-                "avatar_size": 36,
-                "avatar_offset": -10,
+                "avatar_size": 32,
+                "avatar_offset": 0,
                 "checkmark_color": "{{ settings.color_palette.accent }}",
                 "checkmark_icon_color": "{{ settings.color_palette.background }}",
-                "checkmark_size": 16,
+                "checkmark_size": 14,
                 "star_color": "{{ settings.color_palette.accent }}",
                 "stars_translate": 0,
                 "stars_scroll_id": "#shopify-section-reviews",
-                "avatar_1": "shopify://shop_images/aglow-avatar-1.jpg",
                 "avatar_1_verified": true,
-                "avatar_2": "shopify://shop_images/aglow-avatar-2.jpg",
                 "avatar_2_verified": false,
-                "avatar_3": "shopify://shop_images/aglow-avatar-3.jpg",
                 "avatar_3_verified": true,
-                "avatar_4": "shopify://shop_images/aglow-avatar-4.jpg",
                 "avatar_4_verified": false,
-                "avatar_5": "shopify://shop_images/aglow-avatar-5.jpg",
                 "avatar_5_verified": true,
                 "text_1_line_1": "Loved by <strong>thousands</strong> of glowing customers",
-                "text_1_line_1_size": 13,
+                "text_1_line_1_size": 10,
                 "text_1_line_2": "",
-                "text_1_line_2_size": 12,
+                "text_1_line_2_size": 10,
                 "text_1_color": "{{ settings.color_palette.foreground }}",
                 "text_1_bg_color": "{{ settings.color_palette.background_alt }}",
                 "text_1_border_size": 0,
                 "text_1_border_color": "{{ settings.color_palette.icon_background }}",
-                "text_1_offset": -30,
+                "text_1_offset": 0,
                 "text_1_padding_y": 4,
-                "text_1_padding_x": 14,
+                "text_1_padding_x": 8,
                 "text_1_stretch_height": true,
                 "text_2_line_1": "",
                 "text_2_line_1_size": 14,
@@ -311,11 +337,11 @@
                 "text_2_bg_color": "{{ settings.color_palette.background }}",
                 "text_2_border_size": 0,
                 "text_2_border_color": "{{ settings.color_palette.icon_background }}",
-                "text_2_offset": -14,
+                "text_2_offset": 0,
                 "text_2_padding_y": 4,
                 "text_2_padding_x": 14,
                 "text_2_stretch_height": true,
-                "margin_top": 6,
+                "margin_top": 0,
                 "margin_bottom": 0
               },
               "blocks": {}
@@ -334,6 +360,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -354,24 +381,7 @@
               },
               "blocks": {}
             },
-            "social_proof": {
-              "type": "psai-social-proof-verified",
-              "settings": {
-                "profile_image": "shopify://shop_images/aglow-avatar-1.jpg",
-                "profile_image_alt": "Verified customer",
-                "verified_icon": "",
-                "verified_color": "{{ settings.color_palette.accent }}",
-                "username": "AGLOW reviews",
-                "text_content": "<strong>[count] bottles</strong> added to cart today",
-                "count_number": "120",
-                "text_color": "{{ settings.color_palette.foreground }}",
-                "font_size": 15,
-                "alignment": "flex-start",
-                "margin": 6
-              },
-              "blocks": {}
-            },
-            "countdown_timer": {
+            "ship_countdown": {
               "type": "psai-countdown-timer",
               "settings": {
                 "end_time": "2026-06-22T17:00:00",
@@ -385,40 +395,50 @@
                 "layout_mobile": "vertical",
                 "padding_x": 15,
                 "padding_y": 12,
-                "heading": "<strong>Ships today if you order within:</strong>",
-                "heading_size_desktop": 22,
+                "heading": "Ships <strong>today</strong> if you order within:",
+                "heading_size_desktop": 18,
                 "heading_size_mobile": 20,
-                "heading_color_scheme": "text",
+                "heading_color_scheme": "custom",
+                "heading_color": "",
                 "vertical_heading_alignment": "center",
-                "bg_color_scheme": "background-1",
+                "bg_color_scheme": "custom-solid",
+                "background_color": "",
+                "background_gradient": "linear-gradient(180deg, rgba(251, 244, 255, 1), rgba(230, 213, 241, 1) 100%)",
                 "border": "solid",
                 "border_width": 1,
-                "border_color_scheme": "background-2",
+                "border_color_scheme": "custom",
+                "border_color": "{{ settings.color_palette.background_alt }}",
                 "border_opacity": 100,
-                "border_radius": 12,
+                "border_radius": 14,
                 "show_days": false,
                 "label_days": "Days",
                 "show_hours": true,
-                "label_hours": "HRS",
+                "label_hours": "hrs",
                 "show_minutes": true,
-                "label_minutes": "MIN",
+                "label_minutes": "min",
                 "show_seconds": true,
-                "label_seconds": "SEC",
+                "label_seconds": "sec",
                 "timer_style": "1",
                 "timer_spacing": 6,
                 "enable_colons": true,
-                "timer_colon_color_scheme": "text",
-                "timer_text_color_scheme": "text",
+                "timer_colon_color_scheme": "background-1",
+                "timer_colon_color": "",
+                "timer_text_color_scheme": "custom",
+                "timer_text_color": "{{ settings.color_palette.foreground }}",
                 "timer_number_size": 22,
-                "timer_label_color_scheme": "text",
+                "timer_label_color_scheme": "background-1",
+                "timer_label_color": "{{ settings.color_palette.foreground }}",
                 "timer_label_size": 10,
-                "timer_label_margin": 6,
+                "timer_label_margin": 10,
                 "timer_padding_x": 10,
                 "timer_padding_y": 10,
                 "timer_bg_color_scheme": "inverse",
+                "timer_bg_color": "{{ settings.color_palette.foreground }}",
+                "timer_bg_gradient": "linear-gradient(190deg, rgba(20, 20, 20, 1) 28%, rgba(53, 53, 53, 1) 86%)",
                 "border_width_timer": 0,
                 "border_timer": "solid",
                 "timer_border_color_scheme": "background-1",
+                "timer_border_color": "",
                 "border_radius_timer": 8,
                 "margin_top": 15,
                 "margin_bottom": 15
@@ -431,15 +451,28 @@
                 "headline": "Stock up & glow for less",
                 "heading_size": "h6",
                 "style": "normal",
-                "preselected": "2",
+                "accent_color": "accent-1",
+                "preselected": "1",
+                "display_selected_indicator": true,
+                "indicator_top": true,
+                "prices_layout": "price-first-vertical",
                 "update_pdp_prices": true,
+                "enable_variant_selectors": true,
+                "enable_variant_selectors_on_quantity_of_1": false,
+                "pickers_label": "",
+                "pickers_number_text": "<strong>#[index]</strong>",
                 "tier_1_quantity": 1,
                 "tier_1_percentage_off": "0",
                 "tier_1_fixed_off": "0",
                 "tier_1_compare_source": "compare_price",
                 "tier_1_label": "<strong>1 bottle</strong>",
                 "tier_1_benefit": "[price_each] each",
+                "tier_1_benefit_position": "top",
+                "tier_1_benefit_style": "outlined",
+                "tier_1_caption": "",
                 "tier_1_badge": "Try it",
+                "tier_1_badge_style": "1",
+                "tier_1_badge_color": "accent-1",
                 "tier_1_popular": false,
                 "tier_2_quantity": 2,
                 "tier_2_percentage_off": "0",
@@ -447,7 +480,12 @@
                 "tier_2_compare_source": "price",
                 "tier_2_label": "<strong>2 bottles</strong> — most loved",
                 "tier_2_benefit": "[price_each] each · save [amount_saved]",
+                "tier_2_benefit_position": "top",
+                "tier_2_benefit_style": "outlined",
+                "tier_2_caption": "",
                 "tier_2_badge": "Most popular",
+                "tier_2_badge_style": "1",
+                "tier_2_badge_color": "accent-1",
                 "tier_2_popular": true,
                 "tier_3_quantity": 3,
                 "tier_3_percentage_off": "0",
@@ -455,7 +493,12 @@
                 "tier_3_compare_source": "price",
                 "tier_3_label": "<strong>3 bottles</strong> — best value",
                 "tier_3_benefit": "[price_each] each · save [amount_saved]",
+                "tier_3_benefit_position": "top",
+                "tier_3_benefit_style": "outlined",
+                "tier_3_caption": "",
                 "tier_3_badge": "Best value",
+                "tier_3_badge_style": "1",
+                "tier_3_badge_color": "accent-1",
                 "tier_3_popular": false,
                 "tier_4_quantity": 0,
                 "tier_4_percentage_off": "0",
@@ -463,15 +506,36 @@
                 "tier_4_compare_source": "price",
                 "tier_4_label": "<strong>Buy [quantity]</strong>",
                 "tier_4_benefit": "Save [amount_saved]",
+                "tier_4_benefit_position": "top",
+                "tier_4_benefit_style": "outlined",
+                "tier_4_caption": "",
                 "tier_4_badge": "",
+                "tier_4_badge_style": "1",
+                "tier_4_badge_color": "accent-1",
                 "tier_4_popular": false,
-                "show_atc_button": true,
+                "show_atc_button": false,
                 "button_label": "Add to bag",
-                "background_color": "{{ settings.color_palette.background_alt }}",
-                "border_width": 2,
-                "border_radius": 18,
+                "background_color": "{{ settings.color_palette.cream }}",
+                "border_width": 1,
+                "border_radius": 8,
+                "image_width": 50,
                 "padding-block-start": 18,
                 "padding-block-end": 18
+              },
+              "blocks": {}
+            },
+            "social_proof": {
+              "type": "psai-social-proof-verified",
+              "settings": {
+                "profile_image_alt": "Verified customer",
+                "verified_color": "{{ settings.color_palette.accent }}",
+                "username": "AGLOW reviews",
+                "text_content": "<strong>[count] bottles</strong> added to cart today",
+                "count_number": "120",
+                "text_color": "{{ settings.color_palette.foreground }}",
+                "font_size": 13,
+                "alignment": "flex-start",
+                "margin": 6
               },
               "blocks": {}
             },
@@ -484,11 +548,12 @@
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "0.875rem",
+                "font_size": "0.75rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -506,7 +571,7 @@
                 "start_max": 26,
                 "end_stock": 6,
                 "duration_minutes": 30,
-                "message_main": "<strong>Small-batch &amp; fresh-pressed.</strong> We bottle in short runs to keep the vitamin C potent — this batch is moving quickly.",
+                "message_main": "<strong>Small-batch & fresh-pressed.</strong> We bottle in short runs to keep the vitamin C potent — this batch is moving quickly.",
                 "message_stock": "Only [count] bottles left from this batch",
                 "font_size": 14,
                 "inner_spacing": 8,
@@ -522,44 +587,11 @@
               },
               "blocks": {}
             },
-            "shipping_checkpoints": {
-              "type": "psai-shipping-checkpoints",
-              "settings": {
-                "top_text_1": "<strong>Today</strong>",
-                "bottom_text_1": "Order placed",
-                "icon_1": "shopping_bag",
-                "filled_icon_1": false,
-                "min_days_1": 0,
-                "max_days_1": 0,
-                "top_text_2": "<strong>[start_date]</strong>",
-                "bottom_text_2": "Ships within 24h",
-                "icon_2": "local_shipping",
-                "filled_icon_2": false,
-                "min_days_2": 1,
-                "max_days_2": 1,
-                "top_text_3": "<strong>[start_date] – [end_date]</strong>",
-                "bottom_text_3": "At your door",
-                "icon_3": "redeem",
-                "filled_icon_3": false,
-                "min_days_3": 3,
-                "max_days_3": 7,
-                "top_text_4": "",
-                "bottom_text_4": "",
-                "date_format": "mm_dd",
-                "days_labels": "Mon, Tue, Wed, Thu, Fri, Sat, Sun",
-                "months_labels": "Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
-                "days_to_skip": "Saturday, Sunday",
-                "dates_to_skip": "",
-                "bar_color": "{{ settings.color_palette.background_alt }}",
-                "padding-block-start": 8,
-                "padding-block-end": 8
-              },
-              "blocks": {}
-            },
             "payment_icons": {
               "type": "payment-icons",
               "settings": {
                 "horizontal_alignment": "flex-start",
+                "gap": 10,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -572,9 +604,9 @@
               "settings": {
                 "icon": "schedule",
                 "filled_icon": false,
-                "icon_size": "medium",
+                "icon_size": "small",
                 "icon_alignment": "middle",
-                "message": "<p>Order today and get your glow between <strong>[start_date]</strong> and <strong>[end_date]</strong>.</p>",
+                "message": "<h5>Order today and get your glow between <strong>[start_date]</strong> and <strong>[end_date]</strong>.</h5>",
                 "min_shipping_days": 3,
                 "max_shipping_days": 7,
                 "date_format": "mm_dd",
@@ -591,7 +623,10 @@
               "type": "psai-urgency",
               "settings": {
                 "urgency": "This batch is fresh-pressed in small runs to keep the vitamin C potent — when it’s gone, the next batch is a few days out.",
-                "text_color": "{{ settings.color_palette.foreground }}"
+                "color_scheme": "inverse",
+                "text_color": "{{ settings.color_palette.foreground }}",
+                "margin_top": 15,
+                "margin_bottom": 15
               },
               "blocks": {}
             },
@@ -623,13 +658,13 @@
             "product_tabs": {
               "type": "psai-product-tabs",
               "settings": {
-                "tab_text_size": 16,
-                "tab_text_size_mobile": 14,
+                "tab_text_size": 14,
+                "tab_text_size_mobile": 13,
                 "tab_icon_scale": 130,
                 "button_alignment": "left",
                 "divider_thickness": 1,
                 "active_indicator_thickness": 2,
-                "content_size": 15,
+                "content_size": 12,
                 "tab_text_color": "{{ settings.color_palette.foreground }}",
                 "active_tab_color": "{{ settings.color_palette.foreground }}",
                 "divider_color": "{{ settings.color_palette.icon_background }}",
@@ -639,14 +674,17 @@
                 "tab_1_icon": "schedule",
                 "tab_1_filled_icon": false,
                 "tab_1_content": "<p><strong>Use AM and PM, on clean, dry skin.</strong></p><p><strong>Morning (AM):</strong></p><ol><li>Cleanse and pat skin dry — vitamin C absorbs best on dry skin.</li><li>Apply 3–4 drops to your face and neck. Press in gently; don’t rub.</li><li>Wait about 60 seconds, then layer your moisturizer.</li><li><strong>Always finish with SPF 30+.</strong> Vitamin C and sunscreen are a team — C boosts your daytime protection, and SPF protects your fresh glow.</li></ol><p><strong>Evening (PM):</strong></p><ol><li>After cleansing, apply 3–4 drops before your moisturizer or night cream.</li><li>Layering with retinol or niacinamide? Apply C-Bright first, wait 60 seconds, then your next step. (Full layering guide in FAQ.)</li></ol><p><strong>Frequency:</strong> Once or twice daily. New to vitamin C? Start once a day for the first week, then build to twice. Because the formula is low-pH-stable and fragrance-free, most people skip the usual sting — but easing in is always smart.</p><p><strong>Store it right:</strong> Keep the cap tight, away from direct sunlight. The amber miron-glass bottle is built to protect potency — see the Ingredients tab for why that matters.</p>",
+                "tab_1_page": "",
                 "tab_2_title": "Ingredients",
                 "tab_2_icon": "spa",
                 "tab_2_filled_icon": false,
                 "tab_2_content": "<p><strong>Full ingredients (INCI):</strong></p><p>Aqua/Water/Eau, Ascorbic Acid (15% L-Ascorbic Acid, Vitamin C), Propylene Glycol, Glycerin, Ferulic Acid (0.5%), Tocopherol (1%, Vitamin E), Sodium Hyaluronate (Hyaluronic Acid), Centella Asiatica Extract, Terminalia Ferdinandiana (Kakadu Plum) Fruit Extract, Panthenol (Provitamin B5), Sodium Hydroxide, Phenoxyethanol, Ethylhexylglycerin.</p><p><strong>In plain English:</strong> A pure 15% vitamin C serum stabilized with ferulic acid and vitamin E (the gold-standard “CEF” trio), plus hyaluronic acid to plump and Centella + Kakadu plum to soothe and boost brightness. Fragrance-free, vegan, cruelty-free, and made without parabens or silicones — formulated at pH 3.2 so it works without stinging.</p>",
+                "tab_2_page": "",
                 "tab_3_title": "Shipping & returns",
                 "tab_3_icon": "local_shipping",
                 "tab_3_filled_icon": false,
                 "tab_3_content": "<ul><li><strong>Free shipping over $35.</strong> Orders under $35 ship at a flat $4.95.</li><li><strong>Fast dispatch:</strong> every order ships within 24 hours (business days), carbon-neutral.</li><li><strong>Delivery:</strong> typically 3–7 business days in the contiguous US. You’ll get tracking the moment it ships.</li><li><strong>60-Night Glow Guarantee:</strong> try C-Bright for 60 nights. If you don’t love your glow, email us for a full refund — and keep the bottle. No “return the empty” hoops.</li><li><strong>Standard returns:</strong> unopened items can be returned within 30 days for a refund to your original payment method.</li><li><strong>Questions?</strong> Reach us at hello@aglowskin.co — real humans, quick replies.</li></ul>",
+                "tab_3_page": "",
                 "margin_top": 0,
                 "margin_bottom": 0
               },
@@ -659,6 +697,7 @@
                 "display_when": "after_scroll",
                 "button_label": "Add to bag",
                 "custom_btn_color": "{{ settings.color_palette.accent }}",
+                "color_scheme": "background-1",
                 "background_color": "{{ settings.color_palette.cream }}",
                 "picker_type": "combined",
                 "rating_value": 4.8,
@@ -668,6 +707,7 @@
                 "desktop_show_title": true,
                 "desktop_rating_stars": true,
                 "desktop_show_price": true,
+                "desktop_show_sale_badge": true,
                 "desktop_variant_picker": false,
                 "desktop_show_price_in_button": false,
                 "desktop_full_button_width": false,
@@ -676,6 +716,7 @@
                 "mobile_show_title": true,
                 "mobile_rating_stars": false,
                 "mobile_show_price": true,
+                "mobile_show_sale_badge": true,
                 "mobile_variant_picker": false,
                 "mobile_show_price_in_button": false,
                 "mobile_full_button_width": true,
@@ -690,12 +731,11 @@
             "review_avatars",
             "value_prop",
             "benefit_chips",
-            "social_proof",
-            "countdown_timer",
+            "ship_countdown",
             "volume_discount",
+            "social_proof",
             "reassurance",
             "stock_countdown",
-            "shipping_checkpoints",
             "payment_icons",
             "estimated_shipping",
             "urgency",
@@ -712,9 +752,9 @@
         "limit_details_width": false,
         "gap": 48,
         "enable_sticky_add_to_cart": false,
+        "background_color": "{{ settings.color_palette.cream }}",
         "padding-block-start": 24,
-        "padding-block-end": 24,
-        "background_color": "{{ settings.color_palette.cream }}"
+        "padding-block-end": 24
       }
     },
     "trust_bar": {
@@ -727,7 +767,8 @@
             "filled_icon": false,
             "title": "Vegan",
             "text": "<p>100% plant-based, never anything that walked.</p>"
-          }
+          },
+          "blocks": {}
         },
         "icon_2": {
           "type": "_psai-icon-bar-card",
@@ -736,7 +777,8 @@
             "filled_icon": false,
             "title": "Cruelty-free",
             "text": "<p>Never tested on animals — full stop.</p>"
-          }
+          },
+          "blocks": {}
         },
         "icon_3": {
           "type": "_psai-icon-bar-card",
@@ -745,7 +787,8 @@
             "filled_icon": false,
             "title": "Dermatologist-tested",
             "text": "<p>Tested for tolerance on real skin.</p>"
-          }
+          },
+          "blocks": {}
         },
         "icon_4": {
           "type": "_psai-icon-bar-card",
@@ -754,7 +797,8 @@
             "filled_icon": false,
             "title": "Fragrance-free",
             "text": "<p>No added fragrance, even for sensitive skin.</p>"
-          }
+          },
+          "blocks": {}
         },
         "icon_5": {
           "type": "_psai-icon-bar-card",
@@ -763,7 +807,8 @@
             "filled_icon": false,
             "title": "No parabens or silicones",
             "text": "<p>Clean formula, made without the fillers.</p>"
-          }
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -777,23 +822,46 @@
         "heading": "Clean, honest, <strong>and it works</strong>",
         "subheading": "",
         "heading_size": "h3",
+        "custom_size": 40,
+        "custom_size_mobile": 28,
         "alignment": "center",
         "mobile_alignment": "center",
         "highlight_1": "color",
-        "highlight_color": "#F5391F",
+        "highlight_color": "#f5391f",
+        "highlight_color_grad": "linear-gradient(90deg, #6D388B, #36D4FF)",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.background_alt }}",
         "icon_layout": "horizontal",
         "icon_size": "medium",
         "icon_color": "{{ settings.color_palette.accent }}",
+        "cards_color_scheme": "background-1",
+        "cards_custom_colors_background": "{{ settings.color_palette.background }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
+        "cards_custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "cards_custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "cards_custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "card_background": "",
+        "card_padding": 24,
+        "card_radius": 24,
         "columns_desktop": 5,
         "columns_mobile": "1",
         "spacing": 24,
         "section_width": "page-width",
         "enable_slider": false,
-        "padding-block-start": 32,
-        "padding-block-end": 32
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "loop": false,
+        "padding-block-start": 48,
+        "padding-block-end": 48
       }
     },
     "benefits": {
@@ -806,7 +874,8 @@
             "filled_icon": false,
             "title": "Brightens dullness",
             "text": "<p>Visibly wakes up tired, lackluster skin so it looks lit-from-within.</p>"
-          }
+          },
+          "blocks": {}
         },
         "b2": {
           "type": "_psai-icon-bar-card",
@@ -815,7 +884,8 @@
             "filled_icon": false,
             "title": "Evens skin tone",
             "text": "<p>Softens the look of dark spots and post-blemish marks over time.</p>"
-          }
+          },
+          "blocks": {}
         },
         "b3": {
           "type": "_psai-icon-bar-card",
@@ -824,7 +894,8 @@
             "filled_icon": false,
             "title": "Plumps & smooths",
             "text": "<p>Hyaluronic acid cushions fine lines for bouncier, fresher skin.</p>"
-          }
+          },
+          "blocks": {}
         },
         "b4": {
           "type": "_psai-icon-bar-card",
@@ -833,7 +904,8 @@
             "filled_icon": false,
             "title": "No sting, no fragrance",
             "text": "<p>A pH-balanced, fragrance-free formula even sensitive skin can wear daily.</p>"
-          }
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -846,377 +918,318 @@
         "heading": "What C-Bright <strong>does for your skin</strong>",
         "subheading": "",
         "heading_size": "h2",
+        "custom_size": 40,
+        "custom_size_mobile": 28,
         "alignment": "left",
-        "mobile_alignment": "left",
+        "mobile_alignment": "center",
         "highlight_1": "color",
-        "highlight_color": "#F5391F",
+        "highlight_color": "#f5391f",
+        "highlight_color_grad": "linear-gradient(90deg, #6D388B, #36D4FF)",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "color_scheme": "background-2",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.background_alt }}",
         "icon_layout": "horizontal",
-        "icon_size": "large",
+        "icon_size": "medium",
         "icon_color": "{{ settings.color_palette.accent }}",
+        "cards_color_scheme": "background-1",
+        "cards_custom_colors_background": "{{ settings.color_palette.background }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
+        "cards_custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "cards_custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "cards_custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "card_background": "{{ settings.color_palette.cream }}",
-        "card_padding": 24,
+        "card_padding": 16,
         "card_radius": 16,
         "columns_desktop": 2,
         "columns_mobile": "1",
         "spacing": 20,
         "section_width": "page-width",
         "enable_slider": false,
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "loop": false,
         "padding-block-start": 64,
         "padding-block-end": 64
       }
     },
-    "problem_promise": {
-      "type": "section",
+    "comparison": {
+      "type": "psai-comparison-table",
       "blocks": {
-        "heading": {
-          "type": "psai-heading-highlight",
+        "row_1": {
+          "type": "_psai-comparison-row",
           "settings": {
-            "title": "Dull, uneven, tired-looking skin? <strong>Turn the lights on.</strong> Real brightness, <em>without the sting.</em>",
-            "heading_tag": "h2",
-            "title_highlight_1": "color",
-            "title_highlight_1_color": "#F5391F",
-            "title_highlight_2": "underline-solid",
-            "highlight_2_underline_thickness": 3,
-            "title_highlight_2_underline_color": "{{ settings.color_palette.accent }}",
-            "highlight_2_underline_position": 20,
-            "heading_size": "h1",
-            "alignment": "left",
-            "mobile_alignment": "left",
-            "enable_custom_color": false,
-            "margin_top": 0,
-            "margin_bottom": 12
+            "benefit": "<strong>Stable vitamin C complex</strong> — 15% L-AA + Ferulic + Vitamin E (“CEF”)",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
           },
           "blocks": {}
         },
-        "paragraph": {
-          "type": "text",
-          "name": "Editorial paragraph",
+        "row_2": {
+          "type": "_psai-comparison-row",
           "settings": {
-            "text": "<p>You’ve tried vitamin C before. It browned in the bottle, stung when it touched your face, or just… did nothing. That’s not your skin’s fault — it’s the formula. Most vitamin C is unstable and oxidizes before it can work. C-Bright fixes that with a stable, low-pH “CEF” blend that stays potent and absorbs clean, so dullness lifts and tone evens out — the way vitamin C was always supposed to.</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "benefit": "<strong>pH-balanced, no sting</strong> — pH 3.2, absorbs without the burn",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          },
+          "blocks": {}
+        },
+        "row_3": {
+          "type": "_psai-comparison-row",
+          "settings": {
+            "benefit": "<strong>Visible results in 14 days</strong> — 97% saw brighter skin in 2 weeks*",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          },
+          "blocks": {}
+        },
+        "row_4": {
+          "type": "_psai-comparison-row",
+          "settings": {
+            "benefit": "<strong>Soothing actives built in</strong> — Centella + hyaluronic acid",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          },
+          "blocks": {}
+        },
+        "row_5": {
+          "type": "_psai-comparison-row",
+          "settings": {
+            "benefit": "<strong>Fragrance-free &amp; vegan</strong> — vegan, cruelty-free, no added fragrance",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          },
+          "blocks": {}
+        },
+        "row_6": {
+          "type": "_psai-comparison-row",
+          "settings": {
+            "benefit": "<strong>60-Night Glow Guarantee</strong> — love it or a full refund, keep the bottle",
+            "us": true,
+            "others": false,
+            "others_2": false,
+            "others_3": false
+          },
+          "blocks": {}
+        },
+        "row_7": {
+          "type": "_psai-comparison-row",
+          "settings": {
+            "benefit": "<strong>Honest, mid-tier price</strong> — $42 / 30 ml (≈ $1.40/day)",
+            "us": true,
+            "others": true,
+            "others_2": false,
+            "others_3": false
           },
           "blocks": {}
         }
       },
       "block_order": [
-        "heading",
-        "paragraph"
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5",
+        "row_6",
+        "row_7"
       ],
       "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "flex-start",
-        "gap": 12,
+        "heading": "AGLOW C-Bright vs <em>ordinary vitamin C serums</em>",
+        "text": "<p>We win where it counts — and we’re honest about where we don’t.</p><p><em>*Based on an 8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice. Individual results vary.</em></p>",
+        "heading_size": "h2",
+        "custom_size": 40,
+        "custom_size_mobile": 28,
+        "alignment": "left",
+        "mobile_alignment": "center",
+        "highlight_1": "color",
+        "highlight_color": "{{ settings.color_palette.background_alt }}",
+        "highlight_color_grad": "linear-gradient(90deg, #6D388B, #36D4FF)",
+        "highlight_2": "color",
+        "highlight_color_2": "{{ settings.color_palette.foreground }}",
+        "button_label": "",
+        "button_link": "",
+        "button_secondary": false,
+        "atc_label": "",
+        "atc_product": "",
+        "atc_skip_cart": false,
+        "layout": "table_second",
+        "style": "centered",
+        "corner_radius": 20,
+        "number_of_competitors": 1,
+        "highlighted_bg": "{{ settings.color_palette.accent }}",
+        "highlighted_text": "{{ settings.color_palette.background }}",
+        "regular_bg": "{{ settings.color_palette.background }}",
+        "regular_text": "{{ settings.color_palette.foreground }}",
+        "us_label": "AGLOW C-Bright",
+        "us_label_size": 16,
+        "logo_width": 90,
+        "mobile_logo_width": 60,
+        "others_label": "Ordinary vitamin C serums",
+        "others_label_size": 16,
+        "others_logo_width": 90,
+        "others_mobile_logo_width": 60,
+        "others_2_label": "Competitor 2",
+        "others_2_label_size": 18,
+        "others_2_logo_width": 90,
+        "others_2_mobile_logo_width": 60,
+        "others_3_label": "Competitor 3",
+        "others_3_label_size": 18,
+        "others_3_logo_width": 90,
+        "others_3_mobile_logo_width": 60,
+        "checkmark_style": "regular",
+        "checkmark_color": "#ffc66d",
+        "checkmark_bg_color": "#ffc66d",
+        "x_style": "regular",
+        "x_color": "{{ settings.color_palette.foreground }}",
+        "x_bg_color": "{{ settings.color_palette.icon_background }}",
+        "opposite_icon_colors": "original",
+        "regular_separator_opacity": 12,
+        "highlighted_separator_opacity": 0,
+        "minimalistic_border_opacity": 16,
         "section_width": "page-width",
-        "section_height": "",
-        "background_media": "none",
-        "border": "none",
-        "border_radius": 0,
+        "background_color": "{{ settings.color_palette.cream }}",
         "padding-block-start": 64,
-        "padding-block-end": 64,
-        "background_color": "{{ settings.color_palette.cream }}"
+        "padding-block-end": 64
       }
     },
-    "mechanism": {
-      "type": "psai-icon-bar",
+    "pricing": {
+      "type": "psai-pricing-table",
       "blocks": {
-        "m_cef": {
-          "type": "_psai-icon-bar-card",
+        "tier_single": {
+          "type": "_psai-plan",
           "settings": {
-            "icon": "science",
+            "product": "",
+            "variant_index": 1,
+            "card_style": "style-1",
+            "featured": false,
+            "accent_color": "{{ settings.color_palette.accent }}",
+            "accent_text_color": "{{ settings.color_palette.background }}",
+            "badge": "",
+            "badge_bg": "{{ settings.color_palette.foreground }}",
+            "badge_text": "{{ settings.color_palette.background }}",
+            "displayed_image": "hidden",
+            "icon": "",
             "filled_icon": false,
-            "title": "The “CEF” trio",
-            "text": "<p>Pure 15% L-ascorbic acid, stabilized with ferulic acid and vitamin E — the gold-standard blend that stays potent in the bottle and multiplies its brightening power on your skin.</p>"
-          }
+            "title": "1 bottle",
+            "price": "$42",
+            "price_caption": "$42/bottle",
+            "description": "Try it for one full glow cycle.",
+            "desc_alignment": "center",
+            "benefits": "<p>One 30 ml bottle,≈ 6-week supply,Free shipping over $35,60-Night Glow Guarantee</p>",
+            "benefits_alignment": "left",
+            "button_function": "link",
+            "button_label": "Choose 1 bottle",
+            "link": "#shopify-section-main",
+            "button_secondary": false,
+            "button_full_width": true
+          },
+          "blocks": {}
         },
-        "m_kakadu": {
-          "type": "_psai-icon-bar-card",
+        "tier_double": {
+          "type": "_psai-plan",
           "settings": {
-            "icon": "nutrition",
+            "product": "",
+            "variant_index": 2,
+            "card_style": "style-2",
+            "featured": true,
+            "accent_color": "{{ settings.color_palette.dark_text }}",
+            "accent_text_color": "{{ settings.color_palette.foreground }}",
+            "badge": "Most loved",
+            "badge_bg": "{{ settings.color_palette.foreground }}",
+            "badge_text": "{{ settings.color_palette.foreground }}",
+            "displayed_image": "hidden",
+            "icon": "",
             "filled_icon": false,
-            "title": "Kakadu plum boost",
-            "text": "<p>One of the most vitamin-C-dense fruits on earth, layered in alongside the pure L-AA for extra naturally-derived brightening and antioxidant protection.</p>"
-          }
+            "title": "2 bottles",
+            "price": "$72",
+            "price_caption": "$36/bottle · save $12",
+            "description": "Most people repurchase — lock in two.",
+            "desc_alignment": "center",
+            "benefits": "<p>Two 30 ml bottles,≈ 12-week supply,Save 14% vs single,Free priority shipping,60-Night Glow Guarantee</p>",
+            "benefits_alignment": "left",
+            "button_function": "link",
+            "button_label": "Choose 2 bottles",
+            "link": "#shopify-section-main",
+            "button_secondary": false,
+            "button_full_width": true
+          },
+          "blocks": {}
         },
-        "m_centella": {
-          "type": "_psai-icon-bar-card",
+        "tier_triple": {
+          "type": "_psai-plan",
           "settings": {
-            "icon": "spa",
+            "product": "",
+            "variant_index": 1,
+            "card_style": "style-1",
+            "featured": false,
+            "accent_color": "{{ settings.color_palette.accent }}",
+            "accent_text_color": "{{ settings.color_palette.background }}",
+            "badge": "Best value",
+            "badge_bg": "{{ settings.color_palette.foreground }}",
+            "badge_text": "{{ settings.color_palette.background }}",
+            "displayed_image": "hidden",
+            "icon": "",
             "filled_icon": false,
-            "title": "Centella, the soothe factor",
-            "text": "<p>A time-tested calming botanical (aka “cica”) that keeps skin comfortable — it’s why C-Bright feels gentle even at an active 15% strength.</p>"
-          }
-        },
-        "m_ph": {
-          "type": "_psai-icon-bar-card",
-          "settings": {
-            "icon": "balance",
-            "filled_icon": false,
-            "title": "Stable, low-pH formula",
-            "text": "<p>Formulated at pH 3.2 and bottled in UV-protective amber miron glass — low enough to absorb and work, balanced enough to stay comfortable. Effective and tolerable.</p>"
-          }
+            "title": "3 bottles",
+            "price": "$99",
+            "price_caption": "$33/bottle · save $27",
+            "description": "Stock up and never run dry.",
+            "desc_alignment": "center",
+            "benefits": "<p>Three 30 ml bottles,≈ 18-week supply,Lowest price per bottle,Free priority shipping,60-Night Glow Guarantee</p>",
+            "benefits_alignment": "left",
+            "button_function": "link",
+            "button_label": "Choose 3 bottles",
+            "link": "#shopify-section-main",
+            "button_secondary": false,
+            "button_full_width": true
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "m_cef",
-        "m_kakadu",
-        "m_centella",
-        "m_ph"
+        "tier_single",
+        "tier_double",
+        "tier_triple"
       ],
       "settings": {
-        "heading": "Why C-Bright actually <strong>works</strong>",
-        "subheading": "<p>The science, in four honest parts — no fairy dust, just a well-built formula.</p>",
+        "heading": "Choose your <strong>supply</strong>",
+        "subheading": "<p>Same formula, better value the more you keep glowing. Every order is backed by the 60-Night Glow Guarantee.</p>",
         "heading_size": "h2",
+        "custom_size": 40,
+        "custom_size_mobile": 28,
         "alignment": "center",
         "mobile_alignment": "center",
         "highlight_1": "color",
-        "highlight_color": "#F5391F",
+        "highlight_color": "{{ settings.color_palette.accent }}",
+        "highlight_color_grad": "linear-gradient(90deg, #6D388B, #36D4FF)",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "layout": "grid",
+        "columns_desktop": 3,
+        "spacing": 40,
+        "cards_alignment": "flex-start",
+        "icon_size": "medium",
+        "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background_alt }}",
-        "icon_layout": "vertical",
-        "icon_size": "large",
-        "icon_color": "{{ settings.color_palette.accent }}",
-        "card_background": "{{ settings.color_palette.cream }}",
-        "card_padding": 24,
-        "card_radius": 16,
-        "columns_desktop": 4,
-        "columns_mobile": "1",
-        "spacing": 20,
-        "section_width": "page-width",
-        "enable_slider": false,
         "padding-block-start": 64,
         "padding-block-end": 64
-      }
-    },
-    "product_features": {
-      "type": "psai-product-features",
-      "blocks": {
-        "hs_glass": {
-          "type": "hotspot",
-          "settings": {
-            "offset_x": 30,
-            "offset_y": 55,
-            "enable_mobile_position": false,
-            "title": "UV-protective amber miron glass",
-            "text": "<p>Light degrades vitamin C. The amber miron-glass bottle blocks the wavelengths that break it down, so your serum stays potent from first drop to last.</p>",
-            "alignment": "right"
-          }
-        },
-        "hs_dropper": {
-          "type": "hotspot",
-          "settings": {
-            "offset_x": 50,
-            "offset_y": 18,
-            "enable_mobile_position": false,
-            "title": "Precision dropper",
-            "text": "<p>A calibrated glass dropper delivers exactly 3–4 drops — enough for your whole face and neck, with none of the waste. Vitamin C is potent, so more isn’t better.</p>",
-            "alignment": "center"
-          }
-        },
-        "hs_cef": {
-          "type": "hotspot",
-          "settings": {
-            "offset_x": 68,
-            "offset_y": 40,
-            "enable_mobile_position": false,
-            "title": "15% L-AA + ferulic + vitamin E",
-            "text": "<p>The gold-standard “CEF” trio: pure 15% L-ascorbic acid stabilized with 0.5% ferulic acid and 1% vitamin E for brightening power that lasts.</p>",
-            "alignment": "left"
-          }
-        },
-        "hs_ph": {
-          "type": "hotspot",
-          "settings": {
-            "offset_x": 68,
-            "offset_y": 66,
-            "enable_mobile_position": false,
-            "title": "pH 3.2 — no sting",
-            "text": "<p>Low enough to absorb and be effective, balanced enough to stay comfortable. Most people skip the usual vitamin C burn entirely.</p>",
-            "alignment": "left"
-          }
-        },
-        "hs_clean": {
-          "type": "hotspot",
-          "settings": {
-            "offset_x": 34,
-            "offset_y": 78,
-            "enable_mobile_position": false,
-            "title": "Fragrance-free & vegan",
-            "text": "<p>No added fragrance, no parabens, no silicones. Vegan and cruelty-free — gentle enough for sensitive skin, honest from the inside out.</p>",
-            "alignment": "right"
-          }
-        }
-      },
-      "block_order": [
-        "hs_dropper",
-        "hs_glass",
-        "hs_cef",
-        "hs_ph",
-        "hs_clean"
-      ],
-      "settings": {
-        "visibility": "psai-show-all",
-        "heading": "A bottle built for <strong>potency</strong>",
-        "subheading": "<p>Tap the dots to see the details that keep your vitamin C working — from the amber glass to the pH.</p>",
-        "heading_size": "h2",
-        "highlight_1": "color",
-        "highlight_color": "#F5391F",
-        "highlight_2": "none",
-        "button_primary": true,
-        "content_position": "top",
-        "content_alignment": "center",
-        "image": "shopify://shop_images/aglow-pdp-hero.jpg",
-        "mobile_image": "",
-        "image_max_width": 700,
-        "hotspot_open_event": "click",
-        "hotspot_animation": true,
-        "display_price": false,
-        "display_discount_badge": false,
-        "modal_image_size": "full",
-        "modal_width": 340,
-        "modal_width_mobile": 220,
-        "bullet_width": 320,
-        "bullet_width_mobile": 60,
-        "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.cream }}",
-        "padding-block-start": 64,
-        "padding-block-end": 64
-      }
-    },
-    "divider_1": {
-      "type": "psai-section-divider",
-      "settings": {
-        "shape": "waves_2",
-        "flip_horizontal": false,
-        "flip_vertical": false,
-        "shape_color": "{{ settings.color_palette.background_alt }}",
-        "background_color": "{{ settings.color_palette.cream }}",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "signature": {
-      "type": "section",
-      "blocks": {
-        "eyebrow": {
-          "type": "text",
-          "settings": {
-            "text": "<p>See the difference</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "center",
-            "type_preset": "custom",
-            "font": "var(--font-heading--family)",
-            "font_size": "0.875rem",
-            "line_height": "normal",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "wrap": "pretty",
-            "text_color": "{{ settings.color_palette.accent }}"
-          },
-          "blocks": {}
-        },
-        "heading": {
-          "type": "psai-heading-highlight",
-          "settings": {
-            "title": "Watch the <strong>lights come on.</strong>",
-            "heading_tag": "h2",
-            "title_highlight_1": "color",
-            "title_highlight_1_color": "#F5391F",
-            "title_highlight_2": "none",
-            "heading_size": "h1",
-            "alignment": "center",
-            "mobile_alignment": "center",
-            "enable_custom_color": false,
-            "margin_top": 0,
-            "margin_bottom": 18
-          },
-          "blocks": {}
-        },
-        "slider": {
-          "type": "comparison-slider",
-          "settings": {
-            "before_image": "shopify://shop_images/aglow-pdp-before.jpg",
-            "after_image": "shopify://shop_images/aglow-pdp-after.jpg",
-            "slider_style": "horizontal",
-            "show_text": true,
-            "before_text": "Before",
-            "after_text": "After · day 14",
-            "text_preset": "h6",
-            "text_position_horizontal": "start",
-            "text_background": true,
-            "text_background_color": "{{ settings.color_palette.foreground }}",
-            "text_corner_radius": 8,
-            "text_color": "{{ settings.color_palette.dark_text }}",
-            "image_ratio": "portrait",
-            "width": "fill",
-            "width_mobile": "fill",
-            "slider_handle_color": "{{ settings.color_palette.accent }}",
-            "border": "none",
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "caption": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Drag to reveal. *Visible results in 14 days based on an 8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice. Individual results vary.</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "center",
-            "type_preset": "custom",
-            "font": "var(--font-body--family)",
-            "font_size": "0.875rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "text_color": "{{ settings.color_palette.foreground }}"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "eyebrow",
-        "heading",
-        "slider",
-        "caption"
-      ],
-      "settings": {
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "flex-start",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "background_media": "none",
-        "border": "none",
-        "border_radius": 0,
-        "padding-block-start": 88,
-        "padding-block-end": 88,
-        "background_color": "{{ settings.color_palette.background_alt }}"
       }
     },
     "results_timeline": {
@@ -1262,23 +1275,32 @@
         "day28"
       ],
       "settings": {
+        "display_id": false,
+        "visibility": "always-display",
         "section_width": "page-width",
-        "layout": "content_first",
-        "title": "",
-        "heading_size": "h2",
+        "layout": "results_second",
+        "title": "Your glow, day by day",
+        "heading_size": "h1",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
         "title_highlight_1": "none",
+        "title_highlight_color": "{{ settings.color_palette.accent }}",
         "text": "",
-        "results_headline": "Your glow, day by day",
+        "video_muted_autoplay": true,
+        "results_headline": "",
+        "results_title_highlight_color": "{{ settings.color_palette.accent }}",
         "results_headline_size": "h3",
         "results_headline_alignment": "center",
         "results_text": "",
         "style": "circle",
-        "result_layout": "vertical",
+        "result_layout": "horizontal",
         "result_horizontal_spacing": 24,
         "result_vertical_spacing": 24,
         "circle_number_size": 18,
         "number_number_size": 45,
         "number_color": "text",
+        "number_custom_color": "#ff0000",
+        "number_gradient": "linear-gradient(136deg, rgba(10, 234, 237, 1) 11%, rgba(250, 13, 253, 1) 84%)",
         "circle_border_width": 9,
         "circle_diameter": 100,
         "circle_color": "custom",
@@ -1292,9 +1314,552 @@
         "animation_duration": 750,
         "animation_init_delay": 0,
         "caption": "<p>*Visible results in 14 days based on an 8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice. Individual results vary.</p>",
+        "button_label": "",
+        "link": "",
+        "button_style_secondary": false,
+        "atc_button_label": "",
+        "atc_product": "",
+        "atc_skip_cart": false,
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.background_alt }}",
         "padding-block-start": 64,
         "padding-block-end": 64
+      }
+    },
+    "mechanism": {
+      "type": "psai-icon-bar",
+      "blocks": {
+        "m_cef": {
+          "type": "_psai-icon-bar-card",
+          "settings": {
+            "icon": "science",
+            "filled_icon": false,
+            "title": "The “CEF” trio",
+            "text": "<p>Pure 15% L-ascorbic acid, stabilized with ferulic acid and vitamin E — the gold-standard blend that stays potent in the bottle and multiplies its brightening power on your skin.</p>"
+          },
+          "blocks": {}
+        },
+        "m_kakadu": {
+          "type": "_psai-icon-bar-card",
+          "settings": {
+            "icon": "nutrition",
+            "filled_icon": false,
+            "title": "Kakadu plum boost",
+            "text": "<p>One of the most vitamin-C-dense fruits on earth, layered in alongside the pure L-AA for extra naturally-derived brightening and antioxidant protection.</p>"
+          },
+          "blocks": {}
+        },
+        "m_centella": {
+          "type": "_psai-icon-bar-card",
+          "settings": {
+            "icon": "spa",
+            "filled_icon": false,
+            "title": "Centella, the soothe factor",
+            "text": "<p>A time-tested calming botanical (aka “cica”) that keeps skin comfortable — it’s why C-Bright feels gentle even at an active 15% strength.</p>"
+          },
+          "blocks": {}
+        },
+        "m_ph": {
+          "type": "_psai-icon-bar-card",
+          "settings": {
+            "icon": "balance",
+            "filled_icon": false,
+            "title": "Stable, low-pH formula",
+            "text": "<p>Formulated at pH 3.2 and bottled in UV-protective amber miron glass — low enough to absorb and work, balanced enough to stay comfortable. Effective and tolerable.</p>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "m_cef",
+        "m_kakadu",
+        "m_centella",
+        "m_ph"
+      ],
+      "settings": {
+        "heading": "Why C-Bright actually <strong>works</strong>",
+        "subheading": "<p>The science, in four honest parts — no fairy dust, just a well-built formula.</p>",
+        "heading_size": "h2",
+        "custom_size": 40,
+        "custom_size_mobile": 28,
+        "alignment": "center",
+        "mobile_alignment": "center",
+        "highlight_1": "color",
+        "highlight_color": "#f5391f",
+        "highlight_color_grad": "linear-gradient(90deg, #6D388B, #36D4FF)",
+        "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
+        "background_color": "{{ settings.color_palette.background_alt }}",
+        "icon_layout": "vertical",
+        "icon_size": "large",
+        "icon_color": "{{ settings.color_palette.accent }}",
+        "cards_color_scheme": "background-1",
+        "cards_custom_colors_background": "{{ settings.color_palette.background }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
+        "cards_custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "cards_custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "cards_custom_colors_outline_button": "{{ settings.color_palette.accent }}",
+        "card_background": "{{ settings.color_palette.cream }}",
+        "card_padding": 12,
+        "card_radius": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "1",
+        "spacing": 20,
+        "section_width": "page-width",
+        "enable_slider": false,
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "loop": false,
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "product_features": {
+      "type": "psai-product-features",
+      "blocks": {
+        "hs_dropper": {
+          "type": "hotspot",
+          "settings": {
+            "offset_x": 50,
+            "offset_y": 18,
+            "enable_mobile_position": false,
+            "mobile_offset_x": 30,
+            "mobile_offset_y": 30,
+            "product": "",
+            "title": "Precision dropper",
+            "text": "<p>A calibrated glass dropper delivers exactly 3–4 drops — enough for your whole face and neck, with none of the waste. Vitamin C is potent, so more isn’t better.</p>",
+            "alignment": "center"
+          }
+        },
+        "hs_glass": {
+          "type": "hotspot",
+          "settings": {
+            "offset_x": 30,
+            "offset_y": 55,
+            "enable_mobile_position": false,
+            "mobile_offset_x": 30,
+            "mobile_offset_y": 30,
+            "product": "",
+            "title": "UV-protective amber miron glass",
+            "text": "<p>Light degrades vitamin C. The amber miron-glass bottle blocks the wavelengths that break it down, so your serum stays potent from first drop to last.</p>",
+            "alignment": "right"
+          }
+        },
+        "hs_cef": {
+          "type": "hotspot",
+          "settings": {
+            "offset_x": 68,
+            "offset_y": 40,
+            "enable_mobile_position": false,
+            "mobile_offset_x": 30,
+            "mobile_offset_y": 30,
+            "product": "",
+            "title": "15% L-AA + ferulic + vitamin E",
+            "text": "<p>The gold-standard “CEF” trio: pure 15% L-ascorbic acid stabilized with 0.5% ferulic acid and 1% vitamin E for brightening power that lasts.</p>",
+            "alignment": "left"
+          }
+        },
+        "hs_ph": {
+          "type": "hotspot",
+          "settings": {
+            "offset_x": 68,
+            "offset_y": 66,
+            "enable_mobile_position": false,
+            "mobile_offset_x": 30,
+            "mobile_offset_y": 30,
+            "product": "",
+            "title": "pH 3.2 — no sting",
+            "text": "<p>Low enough to absorb and be effective, balanced enough to stay comfortable. Most people skip the usual vitamin C burn entirely.</p>",
+            "alignment": "left"
+          }
+        },
+        "hs_clean": {
+          "type": "hotspot",
+          "settings": {
+            "offset_x": 34,
+            "offset_y": 78,
+            "enable_mobile_position": false,
+            "mobile_offset_x": 30,
+            "mobile_offset_y": 30,
+            "product": "",
+            "title": "Fragrance-free & vegan",
+            "text": "<p>No added fragrance, no parabens, no silicones. Vegan and cruelty-free — gentle enough for sensitive skin, honest from the inside out.</p>",
+            "alignment": "right"
+          }
+        }
+      },
+      "block_order": [
+        "hs_dropper",
+        "hs_glass",
+        "hs_cef",
+        "hs_ph",
+        "hs_clean"
+      ],
+      "settings": {
+        "visibility": "psai-show-all",
+        "heading": "A bottle built for <strong>potency</strong>",
+        "subheading": "<p>Tap the dots to see the details that keep your vitamin C working — from the amber glass to the pH.</p>",
+        "heading_size": "h2",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
+        "highlight_1": "color",
+        "highlight_color": "#f5391f",
+        "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "button_label": "",
+        "button_link": "",
+        "button_primary": true,
+        "atc_button_label": "",
+        "content_position": "top",
+        "content_alignment": "center",
+        "mobile_content_position": "top",
+        "hide_content_on_mobile": false,
+        "content_corner_radius": true,
+        "color_scheme": "background-1",
+        "custom_colors_background": "#2e2a39",
+        "custom_gradient_background": "",
+        "custom_colors_text": "{{ settings.color_palette.background }}",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
+        "section_color_scheme": "background-1",
+        "section_custom_colors_background": "{{ settings.color_palette.background }}",
+        "section_custom_gradient_background": "",
+        "section_custom_colors_text": "{{ settings.color_palette.foreground }}",
+        "image_max_width": 700,
+        "image_corner_radius": false,
+        "hotspot_open_event": "click",
+        "hotspots_color_scheme": "inverse",
+        "hotspot_animation": true,
+        "hotspot_content_color_scheme": "background-1",
+        "display_price": false,
+        "display_discount_badge": false,
+        "modal_image_size": "full",
+        "modal_width": 340,
+        "modal_width_mobile": 220,
+        "bullet_points_color": "inverse",
+        "contain_bullet_points": false,
+        "bullet_width": 320,
+        "bullet_width_mobile": 60,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.cream }}",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "signature": {
+      "type": "section",
+      "blocks": {
+        "eyebrow": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See the difference</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "0.875rem",
+            "line_height": "normal",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.accent }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "heading": {
+          "type": "psai-heading-highlight",
+          "settings": {
+            "title": "Watch the <strong>lights come on.</strong>",
+            "heading_tag": "h2",
+            "title_highlight_1": "color",
+            "title_highlight_1_color": "#f5391f",
+            "title_highlight_1_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_1_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_1_border_radius": 8,
+            "highlight_1_border_width": 0,
+            "highlight_1_border_style": "solid",
+            "highlight_1_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_padding_block": 0.3,
+            "highlight_1_padding_inline": 0.3,
+            "highlight_1_underline_thickness": 2,
+            "title_highlight_1_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_1_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "highlight_1_underline_position": 25,
+            "title_highlight_1_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_handwritten_stroke": 3,
+            "highlight_1_handwritten_position": 60,
+            "title_highlight_2": "none",
+            "title_highlight_2_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_2_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_2_border_radius": 8,
+            "highlight_2_border_width": 0,
+            "highlight_2_border_style": "solid",
+            "highlight_2_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_padding_block": 0.3,
+            "highlight_2_padding_inline": 0.3,
+            "highlight_2_underline_thickness": 2,
+            "title_highlight_2_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "highlight_2_underline_position": 25,
+            "title_highlight_2_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_handwritten_stroke": 3,
+            "highlight_2_handwritten_position": 60,
+            "heading_size": "h1",
+            "custom_desktop_size": 40,
+            "custom_mobile_size": 28,
+            "alignment": "center",
+            "mobile_alignment": "center",
+            "enable_custom_color": false,
+            "custom_color": "#ff0000",
+            "margin_top": 0,
+            "margin_bottom": 18
+          },
+          "blocks": {}
+        },
+        "slider": {
+          "type": "comparison-slider",
+          "settings": {
+            "slider_style": "horizontal",
+            "show_text": true,
+            "before_text": "Before",
+            "after_text": "After · day 14",
+            "text_preset": "h6",
+            "text_position_horizontal": "start",
+            "text_position_vertical": "start",
+            "text_background": true,
+            "text_background_color": "{{ settings.color_palette.foreground }}",
+            "text_corner_radius": 8,
+            "text_color": "{{ settings.color_palette.dark_text }}",
+            "image_ratio": "square",
+            "width": "custom",
+            "custom_width": 41,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "slider_bg_color": "",
+            "slider_handle_color": "{{ settings.color_palette.accent }}",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Drag to reveal. *Visible results in 14 days based on an 8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice. Individual results vary.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.875rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "eyebrow",
+        "heading",
+        "slider",
+        "caption"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "{{ settings.color_palette.background_alt }}",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
+        "border_radius": 0,
+        "padding-block-start": 88,
+        "padding-block-end": 88
+      }
+    },
+    "reviews_ticker": {
+      "type": "psai-horizontal-ticker",
+      "blocks": {
+        "rating": {
+          "type": "_psai-ticker-rating",
+          "settings": {
+            "rating": 4.8,
+            "star_color": "{{ settings.color_palette.accent }}",
+            "label": "<strong>4.8★</strong> from 2,476 verified reviews",
+            "text_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "q_sting": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "Finally a vitamin C that doesn't sting"
+          },
+          "blocks": {}
+        },
+        "q_spots": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "My dark spots are actually fading"
+          },
+          "blocks": {}
+        },
+        "usp_glowing": {
+          "type": "_psai-ticker-usp",
+          "settings": {
+            "icon": "verified",
+            "icon_filled": false,
+            "icon_color": "{{ settings.color_palette.accent }}",
+            "text": "30,000+ bottles glowing",
+            "text_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "q_brighter": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "Visibly brighter in 14 days"
+          },
+          "blocks": {}
+        },
+        "q_bounciest": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "Bounciest my skin has looked in years"
+          },
+          "blocks": {}
+        },
+        "usp_vegan": {
+          "type": "_psai-ticker-usp",
+          "settings": {
+            "icon": "spa",
+            "icon_filled": false,
+            "icon_color": "{{ settings.color_palette.accent }}",
+            "text": "Fragrance-free & vegan",
+            "text_color": "{{ settings.color_palette.foreground }}"
+          },
+          "blocks": {}
+        },
+        "q_noPurge": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "No purge, no peel, just glow"
+          },
+          "blocks": {}
+        },
+        "q_retinol": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "Layers under my retinol with zero drama"
+          },
+          "blocks": {}
+        },
+        "q_skeptic": {
+          "type": "_psai-ticker-text",
+          "settings": {
+            "title": "Skeptic. Converted."
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "rating",
+        "q_sting",
+        "q_spots",
+        "usp_glowing",
+        "q_brighter",
+        "q_bounciest",
+        "usp_vegan",
+        "q_noPurge",
+        "q_retinol",
+        "q_skeptic"
+      ],
+      "disabled": true,
+      "settings": {
+        "visibility": "always-display",
+        "speed": 3,
+        "direction": "normal",
+        "stop_on_hover": false,
+        "mobile_spacing": 48,
+        "desktop_spacing": 80,
+        "mobile_text_size": 24,
+        "desktop_text_size": 29,
+        "italic_text": false,
+        "uppercase_text": false,
+        "bold_text": false,
+        "mobile_image_height": 26,
+        "desktop_image_height": 40,
+        "section_width": "full-width",
+        "color_scheme": "accent-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "background_color": "{{ settings.color_palette.background_alt }}",
+        "hidden_products": "",
+        "enable_specific_display": false,
+        "displayed_products": "",
+        "padding-block-start": 16,
+        "padding-block-end": 16,
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 12
       }
     },
     "reviews": {
@@ -1307,7 +1872,8 @@
             "title": "I’d written off vitamin C completely",
             "text": "<p>By 37 my skin had gone flat and grey — that ‘tired even when I’m rested’ look. I’d tried three vitamin C serums and every one either stung, pilled under my sunscreen, or turned brown in a month and did nothing. A friend swore by AGLOW so I gave it one last shot. Week one: no sting. Week two: the dullness started lifting. By week four my tone was even, the dark mark from an old breakout had faded, and my skin looked lit-from-within. It’s the first serum I’ve actually finished and immediately rebought.</p>",
             "author": "<strong>Naomi A.</strong> — 38, Brooklyn, NY"
-          }
+          },
+          "blocks": {}
         },
         "t_patricia": {
           "type": "_psai-testimonial",
@@ -1316,7 +1882,8 @@
             "title": "The most even my skin has looked since my 30s",
             "text": "<p>Years of double shifts, sun, and not enough sleep showed up as dark patches across my cheeks. I was wary because strong actives usually leave my skin red and angry, but the Centella and hyaluronic acid in this keep it calm. I started in February and stayed consistent. By around week seven the patches had visibly lightened and my skin tone evened out in a way no cream had managed in a decade. I wear far less concealer now, and a younger nurse on my unit asked me what my secret was.</p>",
             "author": "<strong>Patricia G.</strong> — 51, nurse, Raleigh, NC"
-          }
+          },
+          "blocks": {}
         },
         "r_priya": {
           "type": "_psai-testimonial",
@@ -1325,7 +1892,8 @@
             "title": "Finally, a vitamin C that doesn’t sting",
             "text": "<p>I’ve given up on vitamin C serums more times than I can count — every one left my cheeks red and tight within minutes. This one genuinely does not sting, not even a little. Three weeks in and the dull, blotchy patches near my nose have calmed down and my whole face just looks more awake.</p>",
             "author": "<strong>Priya M.</strong> — Austin, TX · Sensitive skin"
-          }
+          },
+          "blocks": {}
         },
         "r_denise": {
           "type": "_psai-testimonial",
@@ -1334,7 +1902,8 @@
             "title": "My dark spots are actually fading",
             "text": "<p>I’ve had stubborn melasma since my second pregnancy and I’d made peace with it. At about week four my husband asked if I’d had something done — the brown patches really are lighter. Not gone, I want to be honest, but noticeably faded and far more even. I’ll be reordering the moment this runs low.</p>",
             "author": "<strong>Denise R.</strong> — Sacramento, CA · Melasma"
-          }
+          },
+          "blocks": {}
         },
         "r_marcus": {
           "type": "_psai-testimonial",
@@ -1343,7 +1912,8 @@
             "title": "Skeptic. Converted.",
             "text": "<p>Full disclosure, I rolled my eyes when my partner put this in the cart. Used it morning and night for a month and my skin tone genuinely evened out — the red ruddiness on my cheeks is way down and people keep saying I look less tired. The dropper makes it idiot-proof. I get it now.</p>",
             "author": "<strong>Marcus T.</strong> — Denver, CO · First serum"
-          }
+          },
+          "blocks": {}
         },
         "r_hannah": {
           "type": "_psai-testimonial",
@@ -1352,7 +1922,8 @@
             "title": "Layers under my retinol with zero drama",
             "text": "<p>I was nervous about stacking a 15% vitamin C with my prescription retinoid. AGLOW in the AM, retinol at night, and my barrier has been completely fine — calm, no flaking. The Centella has to be doing something. My tone is brighter and my skin actually feels stronger, not stripped.</p>",
             "author": "<strong>Hannah K.</strong> — Portland, OR · Retinol user"
-          }
+          },
+          "blocks": {}
         },
         "r_grace": {
           "type": "_psai-testimonial",
@@ -1361,7 +1932,8 @@
             "title": "Two weeks to visibly brighter — not exaggerating",
             "text": "<p>I screenshot my ‘day 1’ selfie because I never believe the 14-day claims. By day 14 the side-by-side was honestly kind of stunning — the grey, washed-out look was gone and there was an actual glow. Texture feels like watery silk, never sticky.</p>",
             "author": "<strong>Grace W.</strong> — Columbus, OH · Normal/dull"
-          }
+          },
+          "blocks": {}
         },
         "r_eleanor": {
           "type": "_psai-testimonial",
@@ -1370,7 +1942,8 @@
             "title": "Calmed my reactive skin AND brightened it",
             "text": "<p>At 47 my skin had gone dull and a little crepey and most actives just made it angry. This is the first vitamin C I can use daily without a flare. Six weeks in, the dull ‘tired’ cast is replaced with a soft brightness and fine lines on my cheeks look softened. It feels like someone turned a light on under my skin.</p>",
             "author": "<strong>Eleanor V.</strong> — Minneapolis, MN · Mature/sensitive"
-          }
+          },
+          "blocks": {}
         },
         "r_brittany": {
           "type": "_psai-testimonial",
@@ -1379,7 +1952,8 @@
             "title": "Was ready to return it… glad I didn’t",
             "text": "<p>Honest review: at two weeks I saw basically nothing and almost used the 60-night guarantee. Then around week five it clicked — my tone evened out, the dull patches on my forehead lifted, and a coworker asked what I changed. Updating to 4-going-on-5. Lesson learned: give it the full month before you judge it.</p>",
             "author": "<strong>Brittany S.</strong> — Nashville, TN · Combination"
-          }
+          },
+          "blocks": {}
         },
         "r_yuki": {
           "type": "_psai-testimonial",
@@ -1388,7 +1962,8 @@
             "title": "The dropper and packaging are chef’s kiss",
             "text": "<p>As someone who reads every INCI list, this one is legit — L-ascorbic acid with ferulic and vitamin E is the gold-standard combo and the amber glass tells me they care about it oxidizing. The dropper dispenses a clean, consistent amount. Half a star off only because I’d love a travel size for my gym bag.</p>",
             "author": "<strong>Yuki T.</strong> — Seattle, WA · Dry, ingredient-savvy"
-          }
+          },
+          "blocks": {}
         },
         "r_linda": {
           "type": "_psai-testimonial",
@@ -1397,7 +1972,8 @@
             "title": "Evened out years of sun damage",
             "text": "<p>Decades in the Arizona sun left my chest and face mottled with sunspots. I’m 54 and not chasing 25 — I just wanted to look less weathered. After about seven weeks the spots on my cheekbones have faded and my skin tone is the most even it’s been in years. I wear less concealer now.</p>",
             "author": "<strong>Linda P.</strong> — Scottsdale, AZ · Mature/sun damage"
-          }
+          },
+          "blocks": {}
         },
         "r_renee": {
           "type": "_psai-testimonial",
@@ -1406,7 +1982,8 @@
             "title": "Great serum, mildly annoying shipping",
             "text": "<p>The serum itself is a five — lightweight, no breakouts, and my post-acne marks are fading faster than with the niacinamide I was using. The only hiccup was my order took a couple extra days to arrive, so four stars overall. The product I have zero complaints about and I’ve already told two friends.</p>",
             "author": "<strong>Renee D.</strong> — Providence, RI · Oily/acne-prone"
-          }
+          },
+          "blocks": {}
         },
         "r_sofia": {
           "type": "_psai-testimonial",
@@ -1415,7 +1992,8 @@
             "title": "Bounciest my skin has looked in years",
             "text": "<p>My skin drinks this up — two drops, pat it in, and it’s gone in about a minute with zero greasy film. By day ten it looked plump and kind of dewy instead of flat and tired. I skip foundation on weekends now, which I have not done since my twenties.</p>",
             "author": "<strong>Sofia L.</strong> — Miami, FL · Dry"
-          }
+          },
+          "blocks": {}
         },
         "r_aisha": {
           "type": "_psai-testimonial",
@@ -1424,7 +2002,8 @@
             "title": "Glow is real, bottle is small",
             "text": "<p>The glow is real and it somehow doesn’t make my oily skin greasier — it sinks in matte-ish, which shocked me. Only knocking a star because at the rate I want to use this, 30 ml goes fast and I wish the bottle were bigger or there was a jumbo size. I’ll keep buying it regardless.</p>",
             "author": "<strong>Aisha B.</strong> — Atlanta, GA · Oily"
-          }
+          },
+          "blocks": {}
         },
         "r_carmen": {
           "type": "_psai-testimonial",
@@ -1433,7 +2012,8 @@
             "title": "Husband stole it, I had to buy two",
             "text": "<p>Bought one to try, my husband started “borrowing” it for his post-shave redness, and now we go through it together. Got the 2-bottle pack on the reorder and it saved us a few bucks. Skin’s brighter for both of us and there’s no weird smell, which he cared about more than I expected.</p>",
             "author": "<strong>Carmen O.</strong> — San Antonio, TX · The 2-bottle buyer"
-          }
+          },
+          "blocks": {}
         },
         "r_tara": {
           "type": "_psai-testimonial",
@@ -1442,7 +2022,8 @@
             "title": "No purge, no peel, just glow",
             "text": "<p>With my rosacea I brace for stinging and a purge with anything new. None of that here. It went on like water, no tingle, and three weeks later my cheeks are less flushed and there’s a healthy brightness instead. Wish I’d found it sooner.</p>",
             "author": "<strong>Tara N.</strong> — Boulder, CO · Rosacea-prone"
-          }
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -1464,13 +2045,19 @@
         "r_tara"
       ],
       "settings": {
+        "visibility": "always-display",
         "heading": "30,000+ glow-getters, <strong>2,476 reviews</strong>",
         "subheading": "4.8★ average · verified buyers · real, unfiltered skin",
         "heading_size": "h2",
-        "heading_alignment": "left",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
+        "heading_alignment": "center",
         "highlight_1": "color",
-        "highlight_color": "#F5391F",
+        "highlight_color": "#f5391f",
+        "highlight_bg_color": "{{ settings.color_palette.background }}",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color_2": "{{ settings.color_palette.background }}",
         "image_ratio": "square",
         "column_alignment": "left",
         "show_stars": true,
@@ -1478,12 +2065,26 @@
         "star_color": "{{ settings.color_palette.accent }}",
         "bg_star_color": "{{ settings.color_palette.icon_background }}",
         "show_quotes": true,
+        "quotes_color_scheme": "accent-2",
+        "cards_color_scheme": "bg-overlay",
+        "cards_custom_colors_background": "{{ settings.color_palette.cream }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
         "section_width": "page-width",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.cream }}",
         "columns_desktop": 3,
         "columns_mobile": "1",
         "gap": 20,
+        "slider_desktop": false,
         "autoplay": false,
+        "autoplay_speed_ms": 5000,
         "loop": true,
         "show_arrows": true,
         "show_dots": true,
@@ -1491,105 +2092,131 @@
         "padding-block-end": 64
       }
     },
-    "comparison": {
-      "type": "psai-comparison-table",
+    "trustpilot": {
+      "type": "psai-trustpilot-reviews",
       "blocks": {
-        "row_1": {
-          "type": "_psai-comparison-row",
+        "tp_naomi": {
+          "type": "_psai-trustpilot-review",
           "settings": {
-            "benefit": "<strong>Stable vitamin C complex</strong> — 15% L-AA + Ferulic + Vitamin E (“CEF”)",
-            "us": true,
-            "others": false
-          }
+            "star_color": "{{ settings.color_palette.accent }}",
+            "bg_star_color": "{{ settings.color_palette.icon_background }}",
+            "star_symbol_color": "{{ settings.color_palette.background }}",
+            "stars_rating": 5,
+            "title": "Finally a vitamin C I actually finished",
+            "text": "<p>I'd given up on vitamin C after three serums that stung or turned brown. Week one with this: no sting. By week four my tone was even and that old dark mark had faded. First serum I've rebought immediately.</p>",
+            "author": "<strong>Naomi A.</strong>"
+          },
+          "blocks": {}
         },
-        "row_2": {
-          "type": "_psai-comparison-row",
+        "tp_patricia": {
+          "type": "_psai-trustpilot-review",
           "settings": {
-            "benefit": "<strong>pH-balanced, no sting</strong> — pH 3.2, absorbs without the burn",
-            "us": true,
-            "others": false
-          }
+            "star_color": "{{ settings.color_palette.accent }}",
+            "bg_star_color": "{{ settings.color_palette.icon_background }}",
+            "star_symbol_color": "{{ settings.color_palette.background }}",
+            "stars_rating": 5,
+            "title": "Most even my skin has looked in a decade",
+            "text": "<p>Strong actives usually leave me red and angry, but the Centella keeps this calm. Around week seven the dark patches on my cheeks had visibly lightened. I wear far less concealer now.</p>",
+            "author": "<strong>Patricia G.</strong>"
+          },
+          "blocks": {}
         },
-        "row_3": {
-          "type": "_psai-comparison-row",
+        "tp_marcus": {
+          "type": "_psai-trustpilot-review",
           "settings": {
-            "benefit": "<strong>Visible results in 14 days</strong> — 97% saw brighter skin in 2 weeks*",
-            "us": true,
-            "others": false
-          }
+            "star_color": "{{ settings.color_palette.accent }}",
+            "bg_star_color": "{{ settings.color_palette.icon_background }}",
+            "star_symbol_color": "{{ settings.color_palette.background }}",
+            "stars_rating": 5,
+            "title": "Skeptic, fully converted",
+            "text": "<p>Rolled my eyes when my partner added this to the cart. A month later the ruddiness on my cheeks is way down and people keep saying I look less tired. The dropper is idiot-proof. I get it now.</p>",
+            "author": "<strong>Marcus T.</strong>"
+          },
+          "blocks": {}
         },
-        "row_4": {
-          "type": "_psai-comparison-row",
+        "tp_grace": {
+          "type": "_psai-trustpilot-review",
           "settings": {
-            "benefit": "<strong>Soothing actives built in</strong> — Centella + hyaluronic acid",
-            "us": true,
-            "others": false
-          }
+            "star_color": "{{ settings.color_palette.accent }}",
+            "bg_star_color": "{{ settings.color_palette.icon_background }}",
+            "star_symbol_color": "{{ settings.color_palette.background }}",
+            "stars_rating": 5,
+            "title": "Two weeks to visibly brighter, not exaggerating",
+            "text": "<p>I screenshot my day-1 selfie because I never believe the 14-day claims. By day 14 the side-by-side was honestly stunning. The washed-out grey was gone and there was a real glow. Texture like watery silk.</p>",
+            "author": "<strong>Grace W.</strong>"
+          },
+          "blocks": {}
         },
-        "row_5": {
-          "type": "_psai-comparison-row",
+        "tp_brittany": {
+          "type": "_psai-trustpilot-review",
           "settings": {
-            "benefit": "<strong>Fragrance-free &amp; vegan</strong> — vegan, cruelty-free, no added fragrance",
-            "us": true,
-            "others": false
-          }
-        },
-        "row_6": {
-          "type": "_psai-comparison-row",
-          "settings": {
-            "benefit": "<strong>60-Night Glow Guarantee</strong> — love it or a full refund, keep the bottle",
-            "us": true,
-            "others": false
-          }
-        },
-        "row_7": {
-          "type": "_psai-comparison-row",
-          "settings": {
-            "benefit": "<strong>Honest, mid-tier price</strong> — $42 / 30 ml (≈ $1.40/day)",
-            "us": true,
-            "others": true
-          }
+            "star_color": "{{ settings.color_palette.accent }}",
+            "bg_star_color": "{{ settings.color_palette.icon_background }}",
+            "star_symbol_color": "{{ settings.color_palette.background }}",
+            "stars_rating": 4.5,
+            "title": "Glad I gave it the full month",
+            "text": "<p>At two weeks I saw basically nothing and almost used the guarantee. Then around week five it clicked. My tone evened out and a coworker asked what I changed. Lesson learned: give it the month.</p>",
+            "author": "<strong>Brittany S.</strong>"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "row_1",
-        "row_2",
-        "row_3",
-        "row_4",
-        "row_5",
-        "row_6",
-        "row_7"
+        "tp_naomi",
+        "tp_patricia",
+        "tp_marcus",
+        "tp_grace",
+        "tp_brittany"
       ],
       "settings": {
-        "heading": "AGLOW C-Bright vs <em>ordinary vitamin C serums</em>",
-        "text": "<p>We win where it counts — and we’re honest about where we don’t.</p><p><em>*Based on an 8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice. Individual results vary.</em></p>",
+        "visibility": "always-display",
+        "heading": "Rated <strong>excellent</strong> by real customers",
         "heading_size": "h2",
-        "alignment": "center",
-        "mobile_alignment": "center",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
+        "desktop_content_position": "above",
+        "content_alignment": "center",
         "highlight_1": "color",
         "highlight_color": "{{ settings.color_palette.accent }}",
-        "highlight_2": "color",
-        "highlight_color_2": "{{ settings.color_palette.foreground }}",
-        "layout": "table_second",
-        "style": "centered",
-        "corner_radius": 20,
-        "number_of_competitors": 1,
-        "us_label": "AGLOW C-Bright",
-        "us_label_size": 18,
-        "others_label": "Ordinary vitamin C serums",
-        "others_label_size": 18,
-        "checkmark_style": "solid",
-        "checkmark_color": "{{ settings.color_palette.accent }}",
-        "checkmark_bg_color": "{{ settings.color_palette.accent }}",
-        "x_style": "regular",
-        "x_color": "{{ settings.color_palette.foreground }}",
-        "x_bg_color": "{{ settings.color_palette.icon_background }}",
-        "opposite_icon_colors": "original",
-        "regular_separator_opacity": 12,
-        "highlighted_separator_opacity": 0,
-        "minimalistic_border_opacity": 16,
+        "highlight_bg_color": "{{ settings.color_palette.background }}",
+        "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color_2": "{{ settings.color_palette.background }}",
+        "subheading": "Excellent [rating] / 5 [rating_stars]",
+        "subheading_rating_text": "<strong>4.8</strong>",
+        "subheading_mobile_text_size": 18,
+        "subheading_desktop_text_size": 20,
+        "subheading_font": "headings",
+        "star_color": "{{ settings.color_palette.accent }}",
+        "bg_star_color": "{{ settings.color_palette.icon_background }}",
+        "star_symbol_color": "{{ settings.color_palette.background }}",
+        "stars_rating": 4.5,
+        "text": "<p>Verified buyers, in their own words. (Styled review cards — not an official Trustpilot widget.)</p>",
+        "cards_border_radius": 16,
+        "card_alignment": "left",
+        "show_stars": true,
+        "cards_color_scheme": "background-2",
+        "cards_custom_colors_background": "{{ settings.color_palette.cream }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
         "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.cream }}",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
+        "background_color": "{{ settings.color_palette.background_alt }}",
+        "columns_desktop": 3,
+        "columns_mobile": "1",
+        "gap": 16,
+        "slider_desktop": false,
+        "autoplay": false,
+        "autoplay_speed_ms": 5000,
+        "loop": true,
+        "show_arrows": true,
+        "show_dots": true,
         "padding-block-start": 64,
         "padding-block-end": 64
       }
@@ -1601,73 +2228,64 @@
           "type": "_psai-fb-post",
           "settings": {
             "post_author": "Priya M.",
-            "post_author_avatar": "shopify://shop_images/aglow-avatar-3.jpg",
             "post_author_verified": true,
             "post_time": "3h ago",
             "post_text": "<p>okay I have to share this because I've given up on vitamin C more times than I can count — every one left my cheeks red and tight. This one genuinely does NOT sting. three weeks in and the blotchy patches near my nose have calmed right down. my whole face just looks more awake 🍊</p>",
-            "post_image": "",
             "post_reactions": "like, love, care",
             "post_reactions_text": "1.2k",
             "post_comments_text": "84 Comments",
             "comment_1_author": "Hannah K.",
-            "comment_1_author_avatar": "shopify://shop_images/aglow-avatar-6.jpg",
             "comment_1_author_verified": false,
             "comment_1_time": "2h ago",
             "comment_1_text": "<p>same!! layered it under my retinol with zero drama. my barrier has been totally fine.</p>",
             "comment_2_author": "Tara N.",
-            "comment_2_author_avatar": "shopify://shop_images/aglow-avatar-1.jpg",
             "comment_2_author_verified": false,
             "comment_2_time": "1h ago",
             "comment_2_text": "<p>rosacea-prone here and no tingle at all. wish I'd found it sooner.</p>"
-          }
+          },
+          "blocks": {}
         },
         "fb_denise": {
           "type": "_psai-fb-post",
           "settings": {
             "post_author": "Denise R.",
-            "post_author_avatar": "shopify://shop_images/aglow-avatar-5.jpg",
             "post_author_verified": false,
             "post_time": "1d ago",
             "post_text": "<p>I've had stubborn melasma since my second pregnancy and made peace with it. at about week four my husband asked if I'd had something done — the brown patches really are lighter. not gone (being honest!) but noticeably faded and so much more even. reordering the second this runs low ✨</p>",
-            "post_image": "",
             "post_reactions": "love, care, wow",
             "post_reactions_text": "642",
             "post_comments_text": "37 Comments",
             "comment_1_author": "Linda P.",
-            "comment_1_author_avatar": "shopify://shop_images/aglow-avatar-8.jpg",
             "comment_1_author_verified": false,
             "comment_1_time": "22h ago",
             "comment_1_text": "<p>Decades of Arizona sun here and same story — the spots on my cheekbones have faded too.</p>",
             "comment_2_author": "",
-            "comment_2_author_avatar": "",
             "comment_2_author_verified": false,
             "comment_2_time": "",
             "comment_2_text": ""
-          }
+          },
+          "blocks": {}
         },
         "fb_carmen": {
           "type": "_psai-fb-post",
           "settings": {
             "post_author": "Carmen O.",
-            "post_author_avatar": "shopify://shop_images/aglow-avatar-7.jpg",
             "post_author_verified": true,
             "post_time": "2d ago",
             "post_text": "<p>bought ONE bottle to try, my husband started “borrowing” it for his post-shave redness, and now we go through it together 😂 got the 2-bottle pack on the reorder and it saved us a few bucks. skin's brighter for both of us and no weird smell, which he cared about more than I expected.</p>",
-            "post_image": "",
             "post_reactions": "like, haha, love",
             "post_reactions_text": "958",
             "post_comments_text": "51 Comments",
             "comment_1_author": "Sofia L.",
-            "comment_1_author_avatar": "shopify://shop_images/aglow-avatar-6.jpg",
             "comment_1_author_verified": false,
             "comment_1_time": "1d ago",
             "comment_1_text": "<p>two drops and it's gone in a minute with zero greasy film — I skip foundation on weekends now.</p>",
             "comment_2_author": "Marcus T.",
-            "comment_2_author_avatar": "shopify://shop_images/aglow-avatar-4.jpg",
             "comment_2_author_verified": false,
             "comment_2_time": "20h ago",
             "comment_2_text": "<p>can confirm the no-smell thing, that's what sold me too.</p>"
-          }
+          },
+          "blocks": {}
         }
       },
       "block_order": [
@@ -1676,13 +2294,19 @@
         "fb_carmen"
       ],
       "settings": {
+        "visibility": "always-display",
         "heading": "What people are <strong>actually</strong> saying",
         "subheading": "Straight from the comments — unfiltered.",
         "heading_size": "h2",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
         "heading_alignment": "center",
         "highlight_1": "color",
         "highlight_color": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color": "{{ settings.color_palette.background }}",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color_2": "{{ settings.color_palette.background }}",
         "post_bg_color": "{{ settings.color_palette.background }}",
         "post_text_color": "{{ settings.color_palette.foreground }}",
         "comments_bg_color": "{{ settings.color_palette.cream }}",
@@ -1694,10 +2318,18 @@
         "reply_label": "Reply",
         "share_label": "Share",
         "section_width": "page-width",
+        "color_scheme": "background-2",
+        "custom_colors_background": "{{ settings.color_palette.cream }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.background_alt }}",
         "columns_desktop": 3,
         "columns_mobile": "1",
         "gap": 24,
+        "slider_desktop": false,
         "autoplay": false,
         "autoplay_speed_ms": 5000,
         "loop": true,
@@ -1715,16 +2347,16 @@
           "settings": {
             "username": "mara.skin",
             "verified": true,
-            "profile_picture": "shopify://shop_images/aglow-avatar-1.jpg",
             "close_friends": false,
-            "story_1_image": "shopify://shop_images/aglow-story-1.jpg",
             "story_1_media_fit": "cover",
             "story_1_time_posted": "12m",
             "story_1_bg": "{{ settings.color_palette.background_alt }}",
-            "story_2_image": "shopify://shop_images/aglow-story-4.jpg",
             "story_2_media_fit": "cover",
             "story_2_time_posted": "1h",
-            "story_2_bg": "{{ settings.color_palette.background_alt }}"
+            "story_2_bg": "{{ settings.color_palette.background_alt }}",
+            "story_3_media_fit": "contain",
+            "story_3_time_posted": "4h",
+            "story_3_bg": "{{ settings.color_palette.dark_icon_background }}"
           }
         },
         "u_theglowdiary": {
@@ -1732,16 +2364,16 @@
           "settings": {
             "username": "theglowdiary",
             "verified": false,
-            "profile_picture": "shopify://shop_images/aglow-avatar-3.jpg",
             "close_friends": true,
-            "story_1_image": "shopify://shop_images/aglow-story-2.jpg",
             "story_1_media_fit": "cover",
             "story_1_time_posted": "34m",
             "story_1_bg": "{{ settings.color_palette.background_alt }}",
-            "story_2_image": "shopify://shop_images/aglow-story-5.jpg",
             "story_2_media_fit": "cover",
             "story_2_time_posted": "2h",
-            "story_2_bg": "{{ settings.color_palette.background_alt }}"
+            "story_2_bg": "{{ settings.color_palette.background_alt }}",
+            "story_3_media_fit": "contain",
+            "story_3_time_posted": "4h",
+            "story_3_bg": "{{ settings.color_palette.dark_icon_background }}"
           }
         },
         "u_honestroutine": {
@@ -1749,16 +2381,16 @@
           "settings": {
             "username": "honest.routine",
             "verified": false,
-            "profile_picture": "shopify://shop_images/aglow-avatar-6.jpg",
             "close_friends": false,
-            "story_1_image": "shopify://shop_images/aglow-story-3.jpg",
             "story_1_media_fit": "cover",
             "story_1_time_posted": "1h",
             "story_1_bg": "{{ settings.color_palette.background_alt }}",
-            "story_2_image": "shopify://shop_images/aglow-story-7.jpg",
             "story_2_media_fit": "cover",
             "story_2_time_posted": "3h",
-            "story_2_bg": "{{ settings.color_palette.background_alt }}"
+            "story_2_bg": "{{ settings.color_palette.background_alt }}",
+            "story_3_media_fit": "contain",
+            "story_3_time_posted": "4h",
+            "story_3_bg": "{{ settings.color_palette.dark_icon_background }}"
           }
         },
         "u_dermdaughter": {
@@ -1766,12 +2398,16 @@
           "settings": {
             "username": "derm.daughter",
             "verified": true,
-            "profile_picture": "shopify://shop_images/aglow-avatar-5.jpg",
             "close_friends": false,
-            "story_1_image": "shopify://shop_images/aglow-story-8.jpg",
             "story_1_media_fit": "cover",
             "story_1_time_posted": "2h",
-            "story_1_bg": "{{ settings.color_palette.background_alt }}"
+            "story_1_bg": "{{ settings.color_palette.background_alt }}",
+            "story_2_media_fit": "contain",
+            "story_2_time_posted": "1h",
+            "story_2_bg": "{{ settings.color_palette.dark_icon_background }}",
+            "story_3_media_fit": "contain",
+            "story_3_time_posted": "4h",
+            "story_3_bg": "{{ settings.color_palette.dark_icon_background }}"
           }
         },
         "u_aglowfam": {
@@ -1779,12 +2415,16 @@
           "settings": {
             "username": "aglow.fam",
             "verified": false,
-            "profile_picture": "shopify://shop_images/aglow-avatar-4.jpg",
             "close_friends": false,
-            "story_1_image": "shopify://shop_images/aglow-story-6.jpg",
             "story_1_media_fit": "cover",
             "story_1_time_posted": "4h",
-            "story_1_bg": "{{ settings.color_palette.background_alt }}"
+            "story_1_bg": "{{ settings.color_palette.background_alt }}",
+            "story_2_media_fit": "contain",
+            "story_2_time_posted": "1h",
+            "story_2_bg": "{{ settings.color_palette.dark_icon_background }}",
+            "story_3_media_fit": "contain",
+            "story_3_time_posted": "4h",
+            "story_3_bg": "{{ settings.color_palette.dark_icon_background }}"
           }
         }
       },
@@ -1796,15 +2436,27 @@
         "u_aglowfam"
       ],
       "settings": {
+        "visibility": "always-display",
         "heading": "On everyone's <strong>shelf</strong>",
         "subheading": "<p>Real mornings, real glow — POV: you finally found the vitamin C that doesn't sting.</p>",
         "heading_size": "h2",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
         "alignment": "center",
         "highlight_1": "color",
         "highlight_color": "{{ settings.color_palette.accent }}",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "button_label": "",
+        "link": "",
+        "button_style_secondary": false,
+        "atc_button_label": "",
         "autoplay_speed": 7,
         "section_width": "page-width",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "{{ settings.color_palette.foreground }}",
         "background_color": "{{ settings.color_palette.cream }}",
         "padding-block-start": 64,
         "padding-block-end": 64
@@ -1816,38 +2468,58 @@
         "t_mara": {
           "type": "_psai-testimonial",
           "settings": {
-            "image": "shopify://shop_images/aglow-founder.jpg",
             "star_rating": 5,
             "title": "Skincare that works — and tells you the truth",
             "text": "<p>I’m Mara Okafor, a licensed esthetician — and for years I had a confession: I hated recommending vitamin C serums. Clients trusted me, then came back frustrated. Their serum had turned brown. It stung. Or it just… did nothing. The science was never the problem — pure vitamin C, stabilized with ferulic acid and vitamin E at the right pH, genuinely transforms skin. The problem was that almost nobody formulated to it honestly.</p><p>So I made the one I wished I could hand my clients. Pure 15% vitamin C, the gold-standard “CEF” blend, no fragrance, no stinging, no broken promises — tested on real people for eight weeks, where 97% saw brighter skin.* That’s AGLOW.</p><p><em>*8-week consumer study, 104 participants, self-assessed. Not a substitute for medical advice.</em></p>",
-            "author": "<strong>Mara Okafor</strong> — Founder &amp; Licensed Esthetician"
-          }
+            "author": "<strong>Mara Okafor</strong> — Founder & Licensed Esthetician"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
         "t_mara"
       ],
       "settings": {
+        "visibility": "always-display",
         "heading": "A note from <strong>our founder</strong>",
         "subheading": "",
         "heading_size": "h2",
+        "custom_desktop_size": 39,
+        "custom_mobile_size": 28,
         "heading_alignment": "center",
         "highlight_1": "color",
         "highlight_color": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color": "{{ settings.color_palette.background }}",
         "highlight_2": "none",
+        "highlight_color_2": "{{ settings.color_palette.accent }}",
+        "highlight_bg_color_2": "{{ settings.color_palette.background }}",
         "image_ratio": "portrait",
         "column_alignment": "left",
         "show_stars": false,
         "inactive_stars_style": "outlined",
         "star_color": "{{ settings.color_palette.accent }}",
         "bg_star_color": "{{ settings.color_palette.icon_background }}",
-        "show_quotes": true,
+        "show_quotes": false,
+        "quotes_color_scheme": "accent-2",
+        "cards_color_scheme": "accent-1",
+        "cards_custom_colors_background": "{{ settings.color_palette.cream }}",
+        "cards_custom_gradient_background": "",
+        "cards_custom_colors_text": "#2e2a39",
         "section_width": "page-width",
+        "color_scheme": "background-1",
+        "custom_colors_background": "{{ settings.color_palette.background }}",
+        "custom_gradient_background": "",
+        "custom_colors_text": "#2e2a39",
+        "custom_colors_solid_button_background": "{{ settings.color_palette.accent }}",
+        "custom_colors_solid_button_text": "{{ settings.color_palette.background }}",
+        "custom_colors_outline_button": "{{ settings.color_palette.accent }}",
         "background_color": "{{ settings.color_palette.foreground }}",
         "columns_desktop": 1,
         "columns_mobile": "1",
         "gap": 20,
+        "slider_desktop": false,
         "autoplay": false,
+        "autoplay_speed_ms": 5000,
         "loop": false,
         "show_arrows": false,
         "show_dots": false,
@@ -1864,12 +2536,46 @@
             "title": "Your questions, <strong>answered honestly</strong>",
             "heading_tag": "h2",
             "title_highlight_1": "color",
-            "title_highlight_1_color": "#F5391F",
+            "title_highlight_1_color": "#f5391f",
+            "title_highlight_1_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_1_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_1_border_radius": 8,
+            "highlight_1_border_width": 0,
+            "highlight_1_border_style": "solid",
+            "highlight_1_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_padding_block": 0.3,
+            "highlight_1_padding_inline": 0.3,
+            "highlight_1_underline_thickness": 2,
+            "title_highlight_1_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_1_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "highlight_1_underline_position": 25,
+            "title_highlight_1_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_handwritten_stroke": 3,
+            "highlight_1_handwritten_position": 60,
             "title_highlight_2": "none",
+            "title_highlight_2_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_2_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_2_border_radius": 8,
+            "highlight_2_border_width": 0,
+            "highlight_2_border_style": "solid",
+            "highlight_2_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_padding_block": 0.3,
+            "highlight_2_padding_inline": 0.3,
+            "highlight_2_underline_thickness": 2,
+            "title_highlight_2_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "highlight_2_underline_position": 25,
+            "title_highlight_2_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_handwritten_stroke": 3,
+            "highlight_2_handwritten_position": 60,
             "heading_size": "h2",
+            "custom_desktop_size": 40,
+            "custom_mobile_size": 28,
             "alignment": "left",
             "mobile_alignment": "left",
             "enable_custom_color": false,
+            "custom_color": "#ff0000",
             "margin_top": 0,
             "margin_bottom": 12
           },
@@ -1882,7 +2588,12 @@
             "dividers": true,
             "divider_color": "{{ settings.color_palette.icon_background }}",
             "type_preset": "h6",
+            "background_color": "",
+            "text_color": "",
             "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
@@ -1895,7 +2606,8 @@
               "settings": {
                 "heading": "Will it sting or irritate my skin?",
                 "open_by_default": true,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a1": {
@@ -1903,7 +2615,23 @@
                   "settings": {
                     "text": "<p>It shouldn’t — and that’s kind of the whole point. Plenty of vitamin C serums burn because they’re unbuffered; we formulated C-Bright at a skin-friendly pH 3.2 and added Centella and hyaluronic acid to keep things calm. Most people, including sensitive and rosacea-prone skin, feel nothing but a light, watery serum. If you’re very reactive, do a small patch test on your jaw for a couple of days first, and ease in every other morning.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -1917,7 +2645,8 @@
               "settings": {
                 "heading": "When will I actually see results?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a2": {
@@ -1925,7 +2654,23 @@
                   "settings": {
                     "text": "<p>Many people notice skin looks fresher and more hydrated within the first week. The visible brightening milestone is two weeks — in our study, 97% saw visibly brighter skin in 2 weeks.* Dark spots and overall evenness keep improving through the 4-week mark and beyond. Give it the full month before you judge it; consistency is what does the work.</p><p><em>*8-week consumer study, 104 participants, self-assessed. Individual results vary. Not a substitute for medical advice.</em></p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -1939,7 +2684,8 @@
               "settings": {
                 "heading": "Can I use it with retinol, niacinamide, or AHAs?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a3": {
@@ -1947,7 +2693,23 @@
                   "settings": {
                     "text": "<p>Yes — and lots of our customers do. The easiest routine: <strong>AGLOW in the morning, retinol at night.</strong> They play perfectly well together that way, and the Centella helps buffer your barrier. Niacinamide layers fine right over C-Bright (the old ‘they cancel out’ myth has been debunked). If you use strong AHAs or BHAs, alternate days or use acids at night so you’re not piling everything on at once. When in doubt, simplify.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -1961,7 +2723,8 @@
               "settings": {
                 "heading": "AM or PM — when should I apply it?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a4": {
@@ -1969,7 +2732,23 @@
                   "settings": {
                     "text": "<p>We’re team <strong>morning.</strong> Vitamin C is an antioxidant, so by day it helps defend against pollution and free radicals and gives you that lit-from-within look under makeup. Apply 2–3 drops to clean, slightly damp skin, pat in, then <strong>always follow with SPF</strong> (vitamin C and sunscreen are a power couple). PM is fine too if mornings are chaos — just stay consistent.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -1983,7 +2762,8 @@
               "settings": {
                 "heading": "Is it safe to use during pregnancy or breastfeeding?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a5": {
@@ -1991,7 +2771,23 @@
                   "settings": {
                     "text": "<p>Topical vitamin C is generally considered one of the gentler actives, and C-Bright is fragrance-free and free of retinoids. That said, we’re not your doctor — <strong>please check with your OB-GYN or dermatologist before adding any new product during pregnancy or breastfeeding.</strong> They know your situation best, and we’d always rather you ask.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2005,7 +2801,8 @@
               "settings": {
                 "heading": "I have oily / acne-prone skin — is this too rich? What about dry skin?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a6": {
@@ -2013,7 +2810,23 @@
                   "settings": {
                     "text": "<p>It works across the board. The texture is a lightweight, watery serum that absorbs in about a minute with no greasy film, so oily and combination skin loves it (it won’t clog or add shine). For dry skin, the hyaluronic acid pulls in moisture and leaves things plump and dewy — just seal it with your moisturizer on top. One formula, most skin types.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2027,7 +2840,8 @@
               "settings": {
                 "heading": "How should I store it, and will it oxidize?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a7": {
@@ -2035,7 +2849,23 @@
                   "settings": {
                     "text": "<p>We bottle C-Bright in <strong>UV-protective amber miron glass</strong> specifically to protect the vitamin C from light, which is the #1 cause of oxidation. Keep the cap closed and store it somewhere cool and dark — a bathroom cabinet or drawer is perfect, away from a sunny windowsill. A slight deepening to pale gold over time is normal and still effective; if it ever turns distinctly dark amber or brown, it’s past its best.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2049,7 +2879,8 @@
               "settings": {
                 "heading": "How many drops do I use, and how long does a bottle last?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a8": {
@@ -2057,7 +2888,23 @@
                   "settings": {
                     "text": "<p>Two to three drops is all you need for your whole face and neck — vitamin C is potent, so more isn’t better. Used once daily as directed, a 30 ml bottle lasts most people <strong>about 6 to 8 weeks</strong>, which works out to roughly $1.40 a day. Heavy-handed? Grab the 2-bottle pack and save.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2071,7 +2918,8 @@
               "settings": {
                 "heading": "Is it vegan and cruelty-free?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a9": {
@@ -2079,7 +2927,23 @@
                   "settings": {
                     "text": "<p>Yes to both. C-Bright is <strong>100% vegan, never tested on animals, and fragrance-free.</strong> It’s also made without parabens and silicones. The vitamin C is boosted with Kakadu plum, one of the richest natural sources of vitamin C on the planet — so the brightening comes from plants, not from anything that walked.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2093,7 +2957,8 @@
               "settings": {
                 "heading": "What if it doesn’t work for me? Tell me about the returns.",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
                 "a10": {
@@ -2101,7 +2966,23 @@
                   "settings": {
                     "text": "<p>You’re covered by our <strong>60-Night Glow Guarantee.</strong> Use it for two full months, and if your skin isn’t visibly happier, email us for a full refund — and <strong>keep the bottle.</strong> We also offer standard 30-day returns on unopened orders. We can be this relaxed about it because, well, the reviews up there aren’t an accident. The risk is on us, not you.</p>",
                     "width": "100%",
-                    "type_preset": "rte"
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
                   },
                   "blocks": {}
                 }
@@ -2131,17 +3012,31 @@
       ],
       "settings": {
         "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "flex-start",
         "gap": 8,
         "section_width": "page-width",
         "section_height": "",
+        "section_height_custom": 50,
         "background_media": "none",
+        "background_color": "{{ settings.color_palette.cream }}",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
         "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
         "border_radius": 0,
         "padding-block-start": 64,
-        "padding-block-end": 64,
-        "background_color": "{{ settings.color_palette.cream }}"
+        "padding-block-end": 64
       }
     },
     "final_cta": {
@@ -2153,15 +3048,46 @@
             "title": "<strong>Turn your lights on.</strong> Brighter skin in 14 days, <em>or your money back.</em>",
             "heading_tag": "h2",
             "title_highlight_1": "color",
-            "title_highlight_1_color": "#F5391F",
+            "title_highlight_1_color": "#f5391f",
+            "title_highlight_1_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_1_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_1_border_radius": 8,
+            "highlight_1_border_width": 0,
+            "highlight_1_border_style": "solid",
+            "highlight_1_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_padding_block": 0.3,
+            "highlight_1_padding_inline": 0.3,
+            "highlight_1_underline_thickness": 2,
+            "title_highlight_1_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_1_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "highlight_1_underline_position": 25,
+            "title_highlight_1_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_1_handwritten_stroke": 3,
+            "highlight_1_handwritten_position": 60,
             "title_highlight_2": "underline-solid",
+            "title_highlight_2_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
+            "title_highlight_2_bg_color": "{{ settings.color_palette.background }}",
+            "highlight_2_border_radius": 8,
+            "highlight_2_border_width": 0,
+            "highlight_2_border_style": "solid",
+            "highlight_2_border_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_padding_block": 0.3,
+            "highlight_2_padding_inline": 0.3,
             "highlight_2_underline_thickness": 3,
             "title_highlight_2_underline_color": "{{ settings.color_palette.accent }}",
+            "title_highlight_2_underline_gradient": "linear-gradient(57deg, rgba(249, 119, 255, 1) 8%, rgba(54, 212, 255, 1) 47%, rgba(43, 252, 135, 1) 83%)",
             "highlight_2_underline_position": 20,
+            "title_highlight_2_handwritten_color": "{{ settings.color_palette.accent }}",
+            "highlight_2_handwritten_stroke": 3,
+            "highlight_2_handwritten_position": 60,
             "heading_size": "h1",
+            "custom_desktop_size": 40,
+            "custom_mobile_size": 28,
             "alignment": "center",
             "mobile_alignment": "center",
             "enable_custom_color": false,
+            "custom_color": "#ff0000",
             "margin_top": 0,
             "margin_bottom": 12
           },
@@ -2173,7 +3099,15 @@
             "label": "Add to bag",
             "link": "#shopify-section-main",
             "open_in_new_tab": false,
-            "style_class": "button"
+            "style_class": "button",
+            "custom_button_background": "{{ settings.color_palette.foreground }}",
+            "custom_button_text": "{{ settings.color_palette.background }}",
+            "custom_button_border": "{{ settings.color_palette.background }}",
+            "link_text_color": "",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
           },
           "blocks": {}
         },
@@ -2187,7 +3121,18 @@
             "type_preset": "custom",
             "font": "var(--font-body--family)",
             "font_size": "0.875rem",
-            "line_height": "normal"
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
           },
           "blocks": {}
         }
@@ -2199,38 +3144,100 @@
       ],
       "settings": {
         "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "center",
         "vertical_alignment_flex_direction_column": "center",
         "gap": 12,
         "section_width": "page-width",
         "section_height": "",
+        "section_height_custom": 50,
         "background_media": "none",
+        "background_color": "{{ settings.color_palette.background_alt }}",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
         "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
         "border_radius": 0,
         "padding-block-start": 88,
-        "padding-block-end": 88,
-        "background_color": "{{ settings.color_palette.background_alt }}"
+        "padding-block-end": 88
+      }
+    },
+    "promo_popup": {
+      "type": "psai-promo-popup",
+      "settings": {
+        "mode": "enabled",
+        "popup_seconds": 6,
+        "popup_days": 30,
+        "display_timer": true,
+        "timer_duration": 3,
+        "layout": "image_first",
+        "color_scheme": "background-1",
+        "background_color": "{{ settings.color_palette.cream }}",
+        "heading_prefix": "Sign up and",
+        "heading": "GET 10% OFF",
+        "heading_size": "h1",
+        "heading_suffix": "your first order",
+        "text": "<p>Join the glow list for 10% off your first AGLOW order, plus early access to drops. No spam — unsubscribe anytime.</p>",
+        "button_label": "Get my 10% off",
+        "dismiss_btn_label": "No thanks",
+        "discount_code": "GLOW10",
+        "success_heading_prefix": "Enjoy your",
+        "success_heading": "10% OFF",
+        "success_heading_size": "h1",
+        "success_heading_suffix": "first glow",
+        "success_text": "<p>Use the code below at checkout to take 10% off your first order.</p>",
+        "discount_code_label": "Discount code:",
+        "copy_button_label": "Copy",
+        "copy_message": "Code copied successfully!",
+        "success_dismiss_btn_label": "Close",
+        "success_display_image": true
+      }
+    },
+    "scroll_top": {
+      "type": "psai-scroll-to-top",
+      "settings": {
+        "enable_scroll_btn": true,
+        "display_after": 500,
+        "color_scheme": "accent-1",
+        "button_label": "Scroll back to top",
+        "background_color": "",
+        "position": "bottom-right",
+        "offset_x": 20,
+        "offset_y": 20
       }
     }
   },
   "order": [
     "lab_showcase_styles",
     "claims_ticker",
+    "scroll_progress",
     "main",
     "trust_bar",
     "benefits",
-    "problem_promise",
+    "comparison",
+    "pricing",
+    "results_timeline",
     "mechanism",
     "product_features",
-    "divider_1",
     "signature",
-    "results_timeline",
+    "reviews_ticker",
     "reviews",
-    "comparison",
+    "trustpilot",
     "facebook",
     "ugc_stories",
     "founder",
     "faq",
-    "final_cta"
+    "final_cta",
+    "promo_popup",
+    "scroll_top"
   ]
 }
