@@ -298,6 +298,35 @@
                 "price"
               ]
             },
+            "buy_buttons": {
+              "type": "buy-buttons",
+              "name": "t:names.product_buy_buttons",
+              "settings": {
+                "stacking": false,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "static": true,
+                  "settings": {
+                    "input_style": "default"
+                  }
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "static": true
+                }
+              },
+              "block_order": []
+            },
             "review_avatars": {
               "type": "psai-review-avatars",
               "settings": {
@@ -642,6 +671,7 @@
           "block_order": [
             "rating_stars_top",
             "header_group",
+            "buy_buttons",
             "review_avatars",
             "value_prop",
             "benefit_chips",
