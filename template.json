@@ -318,11 +318,13 @@
                 },
                 "add-to-cart": {
                   "type": "add-to-cart",
-                  "static": true
+                  "static": true,
+                  "settings": {}
                 },
                 "accelerated-checkout": {
                   "type": "accelerated-checkout",
-                  "static": true
+                  "static": true,
+                  "settings": {}
                 }
               },
               "block_order": []
